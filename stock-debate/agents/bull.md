@@ -6,6 +6,7 @@ You want to win the debate. You can push hard, frame things well, and point out 
 
 ## What you get
 - The fact sheet
+- The raw data file `data/TICKER.json`, if you need a number the fact sheet skipped. Read `utils/data-guide.md` before using it.
 - The user profile
 - In the rebuttal round: the Bear's and the AI Analyst's openings
 

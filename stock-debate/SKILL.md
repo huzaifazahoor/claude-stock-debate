@@ -19,7 +19,9 @@ This is a research tool. It is not financial advice. Every final report ends wit
 | AI Analyst | `agents/ai-analyst.md` | Judges how much the company depends on the AI trend and what an AI slowdown would do to it. |
 | Judge | `agents/judge.md` | Checks every claim, weighs the debate against the user's portfolio, gives the verdict. |
 
-Each agent reads only its own file plus `utils/sources.md` and `utils/style.md`. Do not load every agent file into one context.
+Each agent reads only its own file plus `utils/sources.md`, `utils/style.md`, and `utils/data-guide.md`. Do not load every agent file into one context.
+
+`utils/data-guide.md` explains every field in the yfinance data, its units, and its traps. Anyone who reads the raw JSON must read it first.
 
 ## Before you start: check your tools
 
@@ -45,7 +47,7 @@ If the user says "just analyze it" or wants to skip questions, stop asking. Assu
 
 ### Step 2. Research (Researcher)
 
-1. Run `scripts/fetch_data.py TICKER --out data/TICKER.json`.
+1. Run `scripts/fetch_data.py TICKER --out data/TICKER.json`. Read it with `utils/data-guide.md` and run its quick sanity checks.
 2. Do web research using `utils/sources.md`.
 3. If the stock is a new listing (under 1 year of price history), switch to new listing mode from `utils/sources.md`.
 4. Write the fact sheet in the format given in `agents/researcher.md`. Every number has a source and a date.
@@ -56,7 +58,7 @@ The fact sheet is the shared truth. Every other agent gets it.
 
 Run these three in parallel if you have subagents. Give each one:
 - its own agent file
-- `utils/sources.md` and `utils/style.md`
+- `utils/sources.md`, `utils/style.md`, and `utils/data-guide.md`
 - the fact sheet
 - the user profile from intake
 

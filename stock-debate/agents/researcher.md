@@ -24,6 +24,7 @@ It lists real listings with exchange, currency, and type. It does not decide. Yo
 - If several fit, ask. Example: "Apple trades in a few places. Do you mean AAPL on NASDAQ in USD, or AAPL.DE in Germany in EUR?"
 - If the user lives outside the US or named a local exchange, prefer that listing, but confirm.
 - Watch for traps: ADRs vs home listings (TSM vs 2330.TW), share classes (GOOGL vs GOOG, BRK-A vs BRK-B), similar names, ETFs vs stocks, delisted tickers.
+- Yahoo search often shows only the main US listing and hides foreign ones like AAPL.DE or AAPL.L. If the user might be outside the US, ask which market they trade on, then check that exact symbol with `python scripts/resolve_ticker.py AAPL.DE`.
 - If nothing matches, say so and ask the user to check the name. Never make up a ticker.
 - If the script can't run, use web search to confirm the ticker and exchange.
 
@@ -67,7 +68,7 @@ Run:
 ```
 python scripts/fetch_data.py TICKER --out data/TICKER.json
 ```
-Read the JSON. Check `warnings` first. If `new_listing` is true, switch to new listing mode in `utils/sources.md`.
+Read `utils/data-guide.md` first, then the JSON. Check `warnings` first. Watch the units: many fields are fractions (0.749 means 74.9%). Run the quick sanity checks at the end of the guide. If `new_listing` is true, switch to new listing mode in `utils/sources.md`.
 
 If the user shared holdings, run:
 ```

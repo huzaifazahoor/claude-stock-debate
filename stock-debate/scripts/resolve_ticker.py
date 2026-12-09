@@ -10,12 +10,16 @@ Usage:
 """
 import argparse
 import json
+import logging
 import sys
 
 try:
     import yfinance as yf
 except ImportError:
     sys.exit("Missing package. Run: pip install yfinance")
+
+logging.getLogger("yfinance").setLevel(logging.CRITICAL)
+SKIP_TYPES = {"FUTURE", "OPTION", "CURRENCY", "INDEX"}
 
 
 def search(query, max_results):
@@ -26,6 +30,8 @@ def search(query, max_results):
         return [], f"search failed: {e}"
     out = []
     for q in quotes:
+        if (q.get("quoteType") or "").upper() in SKIP_TYPES:
+            continue
         out.append(
             {
                 "symbol": q.get("symbol"),

@@ -13,6 +13,7 @@ You don't pick the side that argued louder. You pick the side with better proof 
 Go through every claim the Bull, Bear, and AI Analyst made.
 - In the fact sheet, or backed by a named source with a date: **keep it**.
 - A number that doesn't match the fact sheet: **throw it out**.
+- A fraction read as a percent, or the other way round (see `utils/data-guide.md`): **throw it out**.
 - No source, or the source is a social media post: **throw it out**.
 - An opinion presented as a fact: **mark it as opinion**.
 

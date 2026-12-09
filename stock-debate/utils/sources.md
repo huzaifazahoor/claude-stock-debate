@@ -13,10 +13,11 @@ Never get around a paywall or a blocked page. If a source is blocked, use anothe
 ## By topic
 
 ### Analyst upgrades, downgrades, price targets
+- Start with yfinance `upgrades_downgrades` and `recommendations`. They give firm, date, action, and old and new target. See `utils/data-guide.md`.
 - Benzinga analyst ratings page for the ticker. Best single list of recent rating changes.
 - MarketBeat ticker forecast page. Good for consensus and target history.
 - TipRanks. Good for analyst track records.
-- yfinance `analyst_price_targets` and `recommendations` give the consensus. Use the sites above for who changed what and when.
+- Use the sites above to confirm a big change or to go back further than yfinance's last 15 actions.
 
 ### Official filings
 - SEC EDGAR (sec.gov): 10-K (yearly), 10-Q (quarterly), 8-K (big events), S-1 or F-1 (IPO), Form 4 (insider buys and sells), 13F (big funds).

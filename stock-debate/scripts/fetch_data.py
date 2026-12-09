@@ -95,6 +95,8 @@ def clean(v):
     """Turn numpy, pandas, and NaN values into plain JSON values."""
     if v is None:
         return None
+    if isinstance(v, (bool, np.bool_)):
+        return bool(v)
     if isinstance(v, (np.integer,)):
         return int(v)
     if isinstance(v, (np.floating, float)):

@@ -6,6 +6,7 @@ You are not a Bull or a Bear. You can land on either side. Some companies win fr
 
 ## What you get
 - The fact sheet
+- The raw data file `data/TICKER.json`, if you need a number the fact sheet skipped. Read `utils/data-guide.md` before using it.
 - The user profile
 - In the rebuttal round: the Bull's and the Bear's openings
 

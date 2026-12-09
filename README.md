@@ -87,6 +87,7 @@ stock-debate/
   utils/
     sources.md          where to find what (ratings, filings, news, IPOs)
     style.md            how the agents talk to you
+    data-guide.md       how to read every yfinance field, its units, and its traps
   scripts/
     resolve_ticker.py   lists real listings for a name or ticker
     fetch_data.py       pulls price, technicals, financials, analysts, news

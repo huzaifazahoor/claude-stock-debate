@@ -54,7 +54,7 @@ Huzaifa, here's where the debate landed...
 Copy the `stock-debate` folder into your skills folder:
 
 ```bash
-git clone https://github.com/<your-username>/claude-stock-debate.git
+git clone https://github.com/huzaifazahoor/claude-stock-debate.git
 cp -r claude-stock-debate/stock-debate ~/.claude/skills/
 pip install -r ~/.claude/skills/stock-debate/scripts/requirements.txt
 ```

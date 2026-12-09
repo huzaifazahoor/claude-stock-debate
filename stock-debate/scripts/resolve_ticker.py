@@ -26,13 +26,15 @@ def search(query, max_results):
         return [], f"search failed: {e}"
     out = []
     for q in quotes:
-        out.append({
-            "symbol": q.get("symbol"),
-            "name": q.get("longname") or q.get("shortname"),
-            "exchange": q.get("exchDisp") or q.get("exchange"),
-            "type": q.get("typeDisp") or q.get("quoteType"),
-            "sector": q.get("sectorDisp") or q.get("sector"),
-        })
+        out.append(
+            {
+                "symbol": q.get("symbol"),
+                "name": q.get("longname") or q.get("shortname"),
+                "exchange": q.get("exchDisp") or q.get("exchange"),
+                "type": q.get("typeDisp") or q.get("quoteType"),
+                "sector": q.get("sectorDisp") or q.get("sector"),
+            }
+        )
     return out, None
 
 
@@ -52,8 +54,12 @@ def exact_check(symbol):
         fi = yf.Ticker(symbol).fast_info
         price = fi.get("lastPrice")
         if price:
-            return {"symbol": symbol.upper(), "currency": fi.get("currency"),
-                    "exchange": fi.get("exchange"), "last_price": price}
+            return {
+                "symbol": symbol.upper(),
+                "currency": fi.get("currency"),
+                "exchange": fi.get("exchange"),
+                "last_price": price,
+            }
     except Exception:
         pass
     return None
@@ -77,12 +83,18 @@ def main():
     if len(query) <= 12 and " " not in query:
         result["exact_symbol_check"] = exact_check(query)
 
-    equities = [c for c in cands if (c.get("type") or "").lower() in ("equity", "stock")]
+    equities = [
+        c for c in cands if (c.get("type") or "").lower() in ("equity", "stock")
+    ]
     if not cands:
-        result["note"] = "No matches. Ask the user to check the name, or confirm with web search."
+        result["note"] = (
+            "No matches. Ask the user to check the name, or confirm with web search."
+        )
     elif len(equities) > 1:
-        result["note"] = ("More than one stock listing found. If the user did not say which "
-                          "exchange or currency, ask them before going on.")
+        result["note"] = (
+            "More than one stock listing found. If the user did not say which "
+            "exchange or currency, ask them before going on."
+        )
     else:
         result["note"] = "Check the top match fits what the user meant before using it."
 

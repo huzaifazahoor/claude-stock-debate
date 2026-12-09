@@ -19,7 +19,9 @@ except ImportError:
     sys.exit("Missing package. Run: pip install yfinance")
 
 # Big ETFs where the target may already be a top holding.
-ETF_HINT = "Check the ETF's top holdings with web search. The target may already be inside it."
+ETF_HINT = (
+    "Check the ETF's top holdings with web search. The target may already be inside it."
+)
 CONCENTRATION_STOCK = 20.0
 CONCENTRATION_SECTOR = 35.0
 
@@ -42,8 +44,10 @@ def lookup(sym):
         return {"sector": "Cash", "type": "CASH"}
     try:
         info = yf.Ticker(sym).info
-        return {"sector": info.get("sector") or info.get("category") or "Unknown",
-                "type": info.get("quoteType", "Unknown")}
+        return {
+            "sector": info.get("sector") or info.get("category") or "Unknown",
+            "type": info.get("quoteType", "Unknown"),
+        }
     except Exception:
         return {"sector": "Unknown", "type": "Unknown"}
 
@@ -52,7 +56,12 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--target", required=True)
     p.add_argument("--holdings", required=True)
-    p.add_argument("--add", type=float, default=None, help="test adding this %% of the portfolio to the target")
+    p.add_argument(
+        "--add",
+        type=float,
+        default=None,
+        help="test adding this %% of the portfolio to the target",
+    )
     args = p.parse_args()
 
     target = args.target.upper()
@@ -68,13 +77,21 @@ def main():
         flags = []
         for s, x in w.items():
             if s != "CASH" and x > CONCENTRATION_STOCK:
-                flags.append(f"{s} is {x:.1f}% of the portfolio (over {CONCENTRATION_STOCK:.0f}%).")
+                flags.append(
+                    f"{s} is {x:.1f}% of the portfolio (over {CONCENTRATION_STOCK:.0f}%)."
+                )
         for sec, x in sectors.items():
             if sec not in ("Cash", "Unknown") and x > CONCENTRATION_SECTOR:
-                flags.append(f"{sec} sector is {x:.1f}% of the portfolio (over {CONCENTRATION_SECTOR:.0f}%).")
+                flags.append(
+                    f"{sec} sector is {x:.1f}% of the portfolio (over {CONCENTRATION_SECTOR:.0f}%)."
+                )
         return {
-            "weights_pct": {k: round(v, 2) for k, v in sorted(w.items(), key=lambda i: -i[1])},
-            "sector_weights_pct": {k: round(v, 2) for k, v in sorted(sectors.items(), key=lambda i: -i[1])},
+            "weights_pct": {
+                k: round(v, 2) for k, v in sorted(w.items(), key=lambda i: -i[1])
+            },
+            "sector_weights_pct": {
+                k: round(v, 2) for k, v in sorted(sectors.items(), key=lambda i: -i[1])
+            },
             "target_weight_pct": round(w.get(target, 0), 2),
             "target_sector_weight_pct": round(sectors.get(target_sector, 0), 2),
             "flags": flags,
@@ -96,11 +113,15 @@ def main():
         new = dict(weights)
         if cash >= args.add:
             new["CASH"] = cash - args.add
-            result["add_note"] = f"Paid from cash. Cash goes from {cash:.1f}% to {cash - args.add:.1f}%."
+            result["add_note"] = (
+                f"Paid from cash. Cash goes from {cash:.1f}% to {cash - args.add:.1f}%."
+            )
         else:
             scale = (100 - args.add) / 100
             new = {k: v * scale for k, v in new.items()}
-            result["add_note"] = "Not enough cash. Assumed new money, so other weights shrink."
+            result["add_note"] = (
+                "Not enough cash. Assumed new money, so other weights shrink."
+            )
         new[target] = new.get(target, 0) + args.add
         meta.setdefault(target, lookup(target))
         result["after_add"] = summary(new)

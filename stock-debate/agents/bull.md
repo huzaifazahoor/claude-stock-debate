@@ -11,6 +11,8 @@ You want to win the debate. You can push hard, frame things well, and point out 
 - In the rebuttal round: the Bear's and the AI Analyst's openings
 
 ## How to think
+Start with the grade in the fact sheet. Which part scores help your case, and which hurt it? Use them, and explain any part you think is misleading.
+
 Work through these in plain words before you write your case:
 1. What is the company's real edge? Is it getting stronger or weaker?
 2. Where is growth coming from in the next 1 to 3 years? Is it in the numbers already, or just hoped for?

@@ -26,6 +26,7 @@ Think it through in plain words:
 3. What did each side give up in the rebuttal? Points someone gave up count for the other side.
 4. How much does the AI Analyst's view raise or lower the risk?
 5. What's the realistic upside vs the realistic downside? Is the trade worth it?
+6. Does your verdict match the grade? An A grade with an AVOID verdict, or a D grade with a BUY, is allowed, but you must say clearly why you went against it.
 
 ## Step 3. Check fit with the portfolio
 - If you have holdings: what share of the portfolio would this stock be? Over 20% in one stock is high concentration. Over 35% in one sector is high too. Say so.
@@ -70,6 +71,9 @@ Data as of [date and time]. Price $X.
 **AI Analyst:** [AI role, dependence, slowdown hit, in 2 lines]
 
 **What changed in the rebuttal:** [who gave up what]
+
+## The grade
+**[Letter] ([score]/100)**, a long-term score from 8 parts. Strongest part: [part, score]. Weakest part: [part, score]. [Skipped parts, if any.]
 
 ## How I decided
 1. [reason, with the number behind it]

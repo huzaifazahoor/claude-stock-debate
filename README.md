@@ -26,6 +26,25 @@ There are multi-agent trading frameworks already, like TradingAgents. They're gr
 | AI Analyst | Checks how much the company depends on AI and what an AI slowdown would do to it. |
 | Judge | Throws out claims without proof, weighs the debate against your portfolio, and gives the verdict with a confidence level. |
 
+## The grade
+
+Before the debate, every stock gets an A+ to F grade. It's the grading algorithm I built for Meyka AI, a stock research app that reached 800K monthly users, now open source.
+
+It has 8 parts, each scored 0 to 100:
+
+| Part | Weight | What it checks |
+|---|---|---|
+| Sector | 16% | P/E, earnings growth, and 1-year return vs the sector ETF |
+| Industry | 16% | The same, vs the industry ETF |
+| Key metrics | 16% | ROE, free cash flow yield, P/E, debt to equity |
+| Analyst consensus | 14% | Strong buy to strong sell counts |
+| Financial growth | 12% | Revenue, net income, and operating cash flow growth |
+| Index | 11% | Return vs its home index over 1, 3, and 5 years |
+| Price target | 8% | Analyst mean target vs price |
+| Company rating | 7% | Needs FMP data. Skipped on yfinance for now |
+
+Missing parts are skipped and their weight is spread over the rest. The agents argue over the grade, and the Judge has to explain if its verdict goes against it.
+
 ## How a run works
 
 1. **Intake.** The Researcher confirms the exact stock and asks if you own it, what else you hold, how long you plan to hold, and how much risk you can take. Say "just analyze it" to skip.
@@ -92,6 +111,7 @@ stock-debate/
     resolve_ticker.py   lists real listings for a name or ticker
     fetch_data.py       pulls price, technicals, financials, analysts, news
     portfolio_fit.py    checks weight, sector overlap, and concentration
+    grade.py            A+ to F grade, the Meyka AI grading algorithm on yfinance data
     requirements.txt
 ```
 

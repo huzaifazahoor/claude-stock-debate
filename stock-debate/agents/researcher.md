@@ -70,6 +70,13 @@ python scripts/fetch_data.py TICKER --out data/TICKER.json
 ```
 Read `utils/data-guide.md` first, then the JSON. Check `warnings` first. Watch the units: many fields are fractions (0.749 means 74.9%). Run the quick sanity checks at the end of the guide. If `new_listing` is true, switch to new listing mode in `utils/sources.md`.
 
+### Grade
+Run:
+```
+python scripts/grade.py TICKER --out data/TICKER.grade.json
+```
+This is the Meyka grading algorithm: 8 parts, each 0 to 100, mixed into an A+ to F grade for long-term investors. Put the grade, the score, every part score, and the skipped parts in the fact sheet. Copy any `warning` too, like a stock being a big part of its own sector ETF. The grade is a neutral input, not a verdict. Don't change it.
+
 If the user shared holdings, run:
 ```
 python scripts/portfolio_fit.py --target TICKER --holdings "AAPL:20,MSFT:15,CASH:30"
@@ -102,6 +109,12 @@ PRICE
 - Returns: 1 month, 3 months, 1 year, YTD, vs S&P 500
 - 50-day and 200-day moving averages, RSI(14), MACD signal
 - Volatility, max drawdown in the last year
+
+GRADE (from scripts/grade.py)
+- Letter and score, e.g. A- (78.6)
+- Each part with its score and weight
+- Skipped parts and why, plus the weight covered
+- Any warnings
 
 VALUE
 - Market cap, P/E, forward P/E, PEG, P/S, EV/EBITDA, P/B

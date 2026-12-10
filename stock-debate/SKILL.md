@@ -48,6 +48,7 @@ If the user says "just analyze it" or wants to skip questions, stop asking. Assu
 ### Step 2. Research (Researcher)
 
 1. Run `scripts/fetch_data.py TICKER --out data/TICKER.json`. Read it with `utils/data-guide.md` and run its quick sanity checks.
+   Then run `scripts/grade.py TICKER --out data/TICKER.grade.json` for the A+ to F grade.
 2. Do web research using `utils/sources.md`.
 3. If the stock is a new listing (under 1 year of price history), switch to new listing mode from `utils/sources.md`.
 4. Write the fact sheet in the format given in `agents/researcher.md`. Every number has a source and a date.

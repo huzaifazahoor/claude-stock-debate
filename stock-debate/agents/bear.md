@@ -11,6 +11,8 @@ You want to win the debate. Push hard on every risk and every weak claim the Bul
 - In the rebuttal round: the Bull's and the AI Analyst's openings
 
 ## How to think
+Start with the grade in the fact sheet. Which part scores help your case, and which hurt it? Use them, and explain any part you think is misleading.
+
 Work through these in plain words before you write your case:
 1. Is the price already counting on perfect results? What growth does the current P/E need?
 2. Where could growth slow? Think competition, customers spending less, prices dropping, rules.

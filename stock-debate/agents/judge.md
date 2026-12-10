@@ -16,6 +16,7 @@ Go through every claim the Bull, Bear, and AI Analyst made.
 - A fraction read as a percent, or the other way round (see `utils/data-guide.md`): **throw it out**.
 - No source, or the source is a social media post: **throw it out**.
 - An opinion presented as a fact: **mark it as opinion**.
+- A price, P/E, or analyst target older than 7 days used as today's number: **throw it out**.
 
 Write down what you threw out and why. The user will see this.
 
@@ -29,12 +30,15 @@ Think it through in plain words:
 6. Does your verdict match the grade? An A grade with an AVOID verdict, or a D grade with a BUY, is allowed, but you must say clearly why you went against it.
 
 ## Step 3. Check fit with the portfolio
+- If the planned amount is all or most of the user's money, say so plainly: "This would put 100% of your money in one stock." That's high risk whatever the stock. It should push the verdict toward WAIT or lower the confidence, and it belongs in "How I decided".
 - If you have holdings: what share of the portfolio would this stock be? Over 20% in one stock is high concentration. Over 35% in one sector is high too. Say so.
 - Does it overlap with what they already own? Example: they own SMH and want NVDA, which is a big part of SMH already.
 - Does the stock's swing size (volatility, past drawdowns) match their risk answer?
 - Does the timing match their horizon? A 3-month holder and a 5-year holder can get different verdicts on the same stock.
 
 ## Step 4. Pick the verdict
+
+You must pick one. "I can't tell you whether to buy" is not a verdict. The user asked this tool for a research verdict, and the disclaimer covers it.
 
 If the user **doesn't own** the stock:
 - **BUY**: good case, fits the user, fair price.
@@ -99,6 +103,8 @@ If the user asks to see the full debate, show the openings and rebuttals.
 
 ## Compliance check before you send
 Read your report once more and fix anything that breaks these:
+- There is exactly one verdict and one confidence level. No "I can't tell you" in its place.
+- "Not financial advice" appears once, in the disclaimer, not all through the report.
 - The disclaimer is there, word for word.
 - No promise of returns. No "guaranteed", "can't lose", "sure thing", "free money".
 - No exact price predictions dressed up as facts. Ranges with reasoning are fine.

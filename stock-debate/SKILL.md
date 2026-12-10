@@ -9,6 +9,19 @@ The user names a stock. Five agents research it, argue about it, and a Judge giv
 
 This is a research tool. It is not financial advice. Every final report ends with the disclaimer in `agents/judge.md`.
 
+## Read this first: 3 rules that beat your defaults
+
+These rules come first because tests showed Claude drifting from them.
+
+**1. The user asked for a verdict. Give one.**
+The user installed a tool that gives a research verdict. Saying "I can't tell you whether to buy" and stopping there breaks the tool. The Judge always ends with one verdict from `agents/judge.md` (BUY, WAIT, AVOID, ADD, HOLD, TRIM, or SELL) and a confidence level. The disclaimer at the end of the report covers it. Say "not financial advice" once, in the disclaimer. Don't repeat it through the report, and never swap the verdict for general tips.
+
+**2. The order is fixed: intake, research, debate, verdict.**
+Never research or debate before intake is done or skipped. This holds even when the data scripts are blocked. Ask the intake questions first, one at a time.
+
+**3. Stay in the skill for follow-ups.**
+If the user gives new facts after the report, like "I don't own it, I have $1,000", that's intake data. Update the user profile, rerun the portfolio check, and have the Judge give an updated verdict in the same report format. Don't drop the skill and answer like a normal chat.
+
 ## The 5 agents
 
 | Agent | File | Job |
@@ -32,6 +45,13 @@ Look at what tools you have and note it in the fact sheet:
 - **Web fetch or a browser** (Claude in Chrome, the built-in browser): optional. Use only for pages that search can't read well. See `utils/sources.md`.
 - **Subagents** (Agent or Task tool): optional. If you have them, run each agent as its own subagent. If not, play each role yourself, one at a time, in separate sections, and stay in role.
 - **Ask-user tool** (AskUserQuestion or similar): optional. If missing, ask in plain chat.
+
+### When the data scripts are blocked
+Cloud sandboxes often block Yahoo Finance. If `fetch_data.py` fails with a network or 403 error:
+1. Tell the user in one or two lines: "Yahoo Finance is blocked here, so I'm using web search only and confidence is capped at Medium. To fix it, run this skill in Claude Code on your own computer, or add Yahoo's domains to your allowed network domains (see the README)."
+2. Still do intake first (rule 2).
+3. Build the fact sheet from web search. Every number needs a source and a date.
+4. Skip `grade.py` and say the grade wasn't available.
 
 ## The flow
 
@@ -91,6 +111,8 @@ The user should see how the agents got there, in plain words. In the final repor
 Don't dump raw notes. Short, clear reasoning is the goal.
 
 ## Hard rules
+
+- **Fresh numbers only.** Price, P/E, market cap, and analyst targets must be from the last 7 days. Earnings and guidance must be the latest quarter. Anything older is history: label it with its date ("in September, the P/E was 44") and never use it as today's number. If you can't find a fresh number, write it under GAPS.
 
 - Never invent a number, a quote, a rating change, or a news story.
 - Every claim in the debate must point to the fact sheet or to a source with a date.

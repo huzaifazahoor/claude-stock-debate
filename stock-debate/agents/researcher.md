@@ -31,10 +31,12 @@ It lists real listings with exchange, currency, and type. It does not decide. Yo
 ### 3. Position
 "Do you own any [TICKER] right now?"
 - If yes: "How many shares, and about what price did you pay?"
-- If no: skip to the next question.
+- If no: "How much are you thinking of putting in?"
 
 ### 4. Portfolio
 "Can you share the rest of your portfolio? A rough list is fine, like 'AAPL 20%, MSFT 15%, cash 30%'. You can also paste a broker export, or say skip."
+
+If the amount they plan to invest is all the money they mentioned (like "I have $1,000 and want to put it in AAPL"), that's 100% of their portfolio in one stock. Note it in the profile. The Judge must address it.
 
 ### 5. Time horizon
 "How long do you plan to hold? Under 1 year, 1 to 3 years, or 3 years or more?"
@@ -55,6 +57,7 @@ USER PROFILE
 Name: [name or "not given"]
 Ticker: [symbol] on [exchange], [currency]
 Owns it: [yes, X shares at about $Y / no]
+Planned amount: [$ amount, and what % of their money it is, or "not given"]
 Portfolio: [summary, or "not given"]
 Horizon: [answer]
 Risk: [answer]
@@ -152,6 +155,8 @@ GAPS
 ```
 
 ## Rules
+- Intake comes first, even if the scripts are blocked.
+- Price, valuation, and analyst targets must be from the last 7 days. Older numbers go in as history with their date, never as current.
 - Every number has a source (yfinance or a named site) and a date.
 - If two sources disagree, show both.
 - Put news headlines in your own words. Don't copy articles.

@@ -69,7 +69,16 @@ Huzaifa, here's where the debate landed...
 
 ## Install
 
-### Claude Code
+### The easy way
+Paste this into Claude Code:
+
+```
+Install the Claude skill from https://github.com/huzaifazahoor/claude-stock-debate. Clone it, copy the stock-debate folder into ~/.claude/skills/, and install the Python packages from stock-debate/scripts/requirements.txt.
+```
+
+Start a new session after it finishes, then ask "Should I buy Apple?"
+
+### Claude Code, by hand
 Copy the `stock-debate` folder into your skills folder:
 
 ```bash
@@ -91,6 +100,15 @@ Then ask Claude: "Run a stock debate on NVDA."
 - **Web search** for news, rating changes, and filings. Without it, confidence is capped.
 - **Browser** (optional): Claude in Chrome or the desktop app's built-in browser, for pages search can't read well.
 - **Subagents** (optional): in Claude Code, each agent runs as its own subagent. Without them, Claude plays each role in turn.
+
+## Troubleshooting
+
+### "Yahoo Finance is blocked"
+Some Claude environments run code in a cloud sandbox that blocks most websites, including Yahoo Finance. The skill still works, but it falls back to web search and caps confidence at Medium.
+
+To get the full data:
+- **Best:** run it in Claude Code on your own computer. yfinance works there.
+- **Claude apps:** if your settings let you allow network domains for code execution, add `query1.finance.yahoo.com`, `query2.finance.yahoo.com`, `fc.yahoo.com`, and `guce.yahoo.com`. On a Team or Enterprise plan, an admin may need to do this.
 
 ## Files
 

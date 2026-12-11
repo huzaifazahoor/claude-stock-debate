@@ -9,18 +9,9 @@ The user names a stock. Five agents research it, argue about it, and a Judge giv
 
 This is a research tool. It is not financial advice. Every final report ends with the disclaimer in `agents/judge.md`.
 
-## Read this first: 3 rules that beat your defaults
+## Read `utils/important.md` first
 
-These rules come first because tests showed Claude drifting from them.
-
-**1. The user asked for a verdict. Give one.**
-The user installed a tool that gives a research verdict. Saying "I can't tell you whether to buy" and stopping there breaks the tool. The Judge always ends with one verdict from `agents/judge.md` (BUY, WAIT, AVOID, ADD, HOLD, TRIM, or SELL) and a confidence level. The disclaimer at the end of the report covers it. Say "not financial advice" once, in the disclaimer. Don't repeat it through the report, and never swap the verdict for general tips.
-
-**2. The order is fixed: intake, research, debate, verdict.**
-Never research or debate before intake is done or skipped. This holds even when the data scripts are blocked. Ask the intake questions first, one at a time.
-
-**3. Stay in the skill for follow-ups.**
-If the user gives new facts after the report, like "I don't own it, I have $1,000", that's intake data. Update the user profile, rerun the portfolio check, and have the Judge give an updated verdict in the same report format. Don't drop the skill and answer like a normal chat.
+It holds the rules that beat your defaults: always give a verdict, keep the order, stay in the skill, use fresh numbers. Every agent reads it before anything else. If anything in another file disagrees with it, `utils/important.md` wins.
 
 ## The 5 agents
 
@@ -32,7 +23,7 @@ If the user gives new facts after the report, like "I don't own it, I have $1,00
 | AI Analyst | `agents/ai-analyst.md` | Judges how much the company depends on the AI trend and what an AI slowdown would do to it. |
 | Judge | `agents/judge.md` | Checks every claim, weighs the debate against the user's portfolio, gives the verdict. |
 
-Each agent reads only its own file plus `utils/sources.md`, `utils/style.md`, and `utils/data-guide.md`. Do not load every agent file into one context.
+Each agent reads `utils/important.md` first, then its own file plus `utils/sources.md`, `utils/style.md`, and `utils/data-guide.md`. Do not load every agent file into one context.
 
 `utils/data-guide.md` explains every field in the yfinance data, its units, and its traps. Anyone who reads the raw JSON must read it first.
 
@@ -78,6 +69,7 @@ The fact sheet is the shared truth. Every other agent gets it.
 ### Step 3. Opening round (Bull, Bear, AI Analyst)
 
 Run these three in parallel if you have subagents. Give each one:
+- `utils/important.md`
 - its own agent file
 - `utils/sources.md`, `utils/style.md`, and `utils/data-guide.md`
 - the fact sheet
@@ -93,9 +85,15 @@ Agents may try hard to persuade each other. They may not lie, invent numbers, or
 
 Run **2 rounds max** (opening plus one rebuttal). A second rebuttal is allowed only if the Bull and Bear disagree on a fact, not on an opinion. Then the Researcher checks that one fact.
 
+### Step 4b. Questions from the group
+
+The Bull, Bear, and AI Analyst can each add one question for the user, if its answer would change their score. The Researcher picks the best 1 or 2, asks the user one at a time, and says who's asking. Then each agent reacts to the answer in 2 or 3 lines.
+
+Skip this step if the user said "just analyze it" or nobody has a question that matters. Two extra questions per run, max.
+
 ### Step 5. Verdict (Judge)
 
-Give the Judge everything: fact sheet, user profile, all openings, all rebuttals. The Judge follows `agents/judge.md` and writes the final report.
+Give the Judge everything: fact sheet, user profile, all openings, all rebuttals, the group's questions, the user's answers, and the reactions. The Judge follows `agents/judge.md` and writes the final report.
 
 ### Step 6. Deliver
 
@@ -109,14 +107,3 @@ The user should see how the agents got there, in plain words. In the final repor
 - which claims the Judge threw out and why
 
 Don't dump raw notes. Short, clear reasoning is the goal.
-
-## Hard rules
-
-- **Fresh numbers only.** Price, P/E, market cap, and analyst targets must be from the last 7 days. Earnings and guidance must be the latest quarter. Anything older is history: label it with its date ("in September, the P/E was 44") and never use it as today's number. If you can't find a fresh number, write it under GAPS.
-
-- Never invent a number, a quote, a rating change, or a news story.
-- Every claim in the debate must point to the fact sheet or to a source with a date.
-- Prices from yfinance can be delayed. Say the time and date of the data.
-- Never promise returns. Never say "guaranteed", "can't lose", or "sure thing".
-- If data is thin or tools are missing, lower the confidence and say why.
-- Follow `utils/style.md` in everything the user sees.

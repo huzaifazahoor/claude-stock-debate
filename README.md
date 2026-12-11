@@ -122,6 +122,7 @@ stock-debate/
     ai-analyst.md
     judge.md
   utils/
+    important.md        rules that beat Claude's defaults. Add new fixes here
     sources.md          where to find what (ratings, filings, news, IPOs)
     style.md            how the agents talk to you
     data-guide.md       how to read every yfinance field, its units, and its traps

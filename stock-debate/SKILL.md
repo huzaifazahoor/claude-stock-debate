@@ -37,6 +37,8 @@ A user can also paste their own Finviz URL. Run it as-is with `--url`.
 
 Each agent reads `utils/important.md` first, then its own file plus `utils/sources.md`, `utils/style.md`, and `utils/data-guide.md`. Do not load every agent file into one context.
 
+In Find stocks mode, the Researcher also reads `utils/finviz-guide.md` before building a screen. Other agents don't need it, because they only see the shortlist.
+
 `utils/data-guide.md` explains every field in the yfinance data, its units, and its traps. Anyone who reads the raw JSON must read it first.
 
 ## Before you start: check your tools

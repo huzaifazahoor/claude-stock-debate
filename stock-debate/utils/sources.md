@@ -12,6 +12,11 @@ Never get around a paywall or a blocked page. If a source is blocked, use anothe
 
 ## By topic
 
+### Finding stocks (screens)
+- `scripts/finviz_screen.py` with filters from `scripts/finviz_map.json`. Follow `utils/finviz-guide.md`.
+- Use it when the user wants a list of stocks, or to find peers for a stock ("other profitable semiconductor companies under $50B"), for example `industry_semiconductors,cap_midover,fa_netmargin_pos`.
+- Finviz signals give daily lists: new highs, upgrades, insider buying, unusual volume.
+
 ### Analyst upgrades, downgrades, price targets
 - Start with yfinance `upgrades_downgrades` and `recommendations`. They give firm, date, action, and old and new target. See `utils/data-guide.md`.
 - Benzinga analyst ratings page for the ticker. Best single list of recent rating changes.

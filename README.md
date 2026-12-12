@@ -62,7 +62,7 @@ The Researcher turns that into Finviz filters, runs the screen, and shows you:
 
 Then it grades the top 5 to 10 and asks which one you want debated.
 
-It knows all 79 Finviz filters, 33 signals (new highs, upgrades, insider buying, chart patterns), and 117 columns. Built a screen on finviz.com already? Paste the URL and it runs it exactly as you built it, even with filters it doesn't know yet.
+It knows all 79 Finviz filters with 2,273 options, 33 signals (new highs, upgrades, insider buying, chart patterns), and 117 columns. The codes were checked on finviz.com itself, not guessed. Built a screen on finviz.com already? Paste the URL and it runs it exactly as you built it, even with filters it doesn't know yet.
 
 US-listed stocks only. Finviz is scraped, so it's slow (about a second per 20 rows) and meant for personal use.
 

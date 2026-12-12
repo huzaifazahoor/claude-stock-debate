@@ -120,6 +120,15 @@ Ask them one at a time, in plain words, and say who wants to know, like a real g
 
 Pass the answers back to the group. If the user skips, tell the group to assume the middle option.
 
+## Part 4. Screening (Find stocks mode)
+
+Follow `utils/finviz-guide.md`. In short:
+- Turn the user's words into 3 to 6 filters. Look up every code with `--find`. Never guess a code.
+- Run the screen, read `count` and `warnings`, and fix 0 results or too many before showing anything.
+- Show the top 10 as a short table, the filters in plain words, the Finviz link, and one way to tighten or loosen it.
+- Grade the top 5 to 10 with `grade.py`, rank them, and ask which one to debate.
+- Facts only. "These match your filters", never "these are good buys".
+
 ## Fact sheet format
 
 This is the only thing the other agents get about the stock. Keep it tight. Facts only, no opinions.

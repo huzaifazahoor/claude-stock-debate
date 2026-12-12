@@ -4,6 +4,8 @@ A Claude skill where 5 AI agents argue about a stock before giving you a verdict
 
 You type "NVDA". A Researcher pulls the data and news. A Bull and a Bear argue. An AI Analyst checks how much the stock depends on the AI trend. A Judge checks every claim, looks at your portfolio, and says buy, wait, or avoid (or add, hold, trim, or sell if you already own it).
 
+Don't have a stock in mind? Ask "find me cheap profitable tech stocks". It screens Finviz, grades the shortlist, and lets you pick one to debate.
+
 No API keys. No servers. It runs inside Claude.
 
 > This is a research tool, not financial advice.
@@ -44,6 +46,25 @@ It has 8 parts, each scored 0 to 100:
 | Company rating | 7% | Needs FMP data. Skipped on yfinance for now |
 
 Missing parts are skipped and their weight is spread over the rest. The agents argue over the grade, and the Judge has to explain if its verdict goes against it.
+
+## Find stocks with the Finviz screener
+
+Ask in plain words:
+- "Find me large, profitable companies with low debt that analysts like"
+- "AI stocks with sales growing over 20%"
+- "Dividend stocks over 3% with a safe payout"
+- "What are insiders buying this week?"
+
+The Researcher turns that into Finviz filters, runs the screen, and shows you:
+- the top matches in a short table
+- the filters in plain words
+- a Finviz link you can open and change
+
+Then it grades the top 5 to 10 and asks which one you want debated.
+
+It knows all 79 Finviz filters, 33 signals (new highs, upgrades, insider buying, chart patterns), and 117 columns. Built a screen on finviz.com already? Paste the URL and it runs it exactly as you built it, even with filters it doesn't know yet.
+
+US-listed stocks only. Finviz is scraped, so it's slow (about a second per 20 rows) and meant for personal use.
 
 ## How a run works
 
@@ -126,11 +147,14 @@ stock-debate/
     sources.md          where to find what (ratings, filings, news, IPOs)
     style.md            how the agents talk to you
     data-guide.md       how to read every yfinance field, its units, and its traps
+    finviz-guide.md     how to turn plain words into Finviz filters, recipes, signals, columns
   scripts/
     resolve_ticker.py   lists real listings for a name or ticker
     fetch_data.py       pulls price, technicals, financials, analysts, news
     portfolio_fit.py    checks weight, sector overlap, and concentration
     grade.py            A+ to F grade, the Meyka AI grading algorithm on yfinance data
+    finviz_screen.py    runs a Finviz screen from filter codes or a pasted URL
+    finviz_map.json     every Finviz filter, option, signal, column, and sort order with URL codes
     requirements.txt
 ```
 
@@ -139,6 +163,7 @@ stock-debate/
 - Data comes from yfinance, which is unofficial. Prices can be delayed, and Yahoo sometimes blocks heavy use. Big numbers get checked against a second source.
 - yfinance has no "AI revenue" field, so the AI Analyst estimates from filings and says when it's guessing.
 - New listings have little data, so confidence is capped at Medium.
+- The Finviz screener is US stocks only and scrapes finviz.com, so it can break when Finviz changes its page. Run `python stock-debate/scripts/finviz_screen.py --refresh-map` to pick up new filters.
 - Agents can still make mistakes. The Judge throws out unsourced claims, but always check the facts yourself.
 
 ## Disclaimer

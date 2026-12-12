@@ -111,3 +111,7 @@ Before you write the fact sheet, check:
 5. `last_date` is the last trading day. If it's older than 1 trading day, say so
 
 If a check fails, say so in the fact sheet under GAPS. Don't quietly fix it.
+
+## Finviz screener data
+
+Finviz results follow different rules. Percent columns come back as fractions (0.25 = 25%), and market cap comes back as a full number. See the "Read the results" part of `utils/finviz-guide.md`.

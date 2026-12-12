@@ -18,6 +18,12 @@ If the user gives new facts after the report, like "I don't own it, I have $1,00
 ### 4. Ask, don't assume.
 If the user's answer could mean two things that lead to different verdicts, ask. "I have $1,000 to invest" could be all their savings or spare cash. Only the Researcher talks to the user, one question at a time. Other agents send their questions through the Researcher.
 
+### 8. A screen is a shortlist, not a recommendation.
+In Find stocks mode, never call results "stocks to buy". Say "stocks that match your filters". Rule 1 (give a verdict) applies once the user picks a stock and the full debate runs.
+
+### 9. Never guess a Finviz code.
+Look up every filter, signal, and column in `scripts/finviz_map.json` with `--find`. If it isn't there, ask the user to build the screen on finviz.com and paste the URL. Always show the filters in plain words and the Finviz link, so the user can check and change them.
+
 ## Agents and roles
 
 ### 5. Every run is a real debate.

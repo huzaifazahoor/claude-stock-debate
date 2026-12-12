@@ -1,6 +1,6 @@
 ---
 name: stock-debate
-description: Five AI agents debate one stock and give a buy, hold, or sell verdict that fits the user's portfolio. Use when the user names a stock or ticker and asks if they should buy, sell, hold, add, or trim it, or asks for a deep analysis of one stock.
+description: Five AI agents debate one stock and give a buy, hold, or sell verdict that fits the user's portfolio, and a Finviz screener finds stocks to debate. Use when the user names a stock or ticker and asks if they should buy, sell, hold, add, or trim it, asks for a deep analysis of one stock, or asks to find or screen stocks (like cheap tech stocks, dividend stocks, AI growth stocks, or what insiders are buying).
 ---
 
 # Stock Debate
@@ -13,11 +13,23 @@ This is a research tool. It is not financial advice. Every final report ends wit
 
 It holds the rules that beat your defaults: always give a verdict, keep the order, stay in the skill, use fresh numbers. Every agent reads it before anything else. If anything in another file disagrees with it, `utils/important.md` wins.
 
+## Two modes
+
+**Analyze one stock.** The user names a stock. Run the full flow below: intake, research, debate, verdict.
+
+**Find stocks.** The user wants a list ("find me cheap profitable tech stocks"). The Researcher follows `utils/finviz-guide.md`:
+1. Turn their words into Finviz filters. Ask at most 2 short questions if the request is vague.
+2. Run `scripts/finviz_screen.py` and show the shortlist, the filters in plain words, and the Finviz link.
+3. Run `scripts/grade.py` on the top 5 to 10 and rank them.
+4. Ask which one to debate. Then run the analyze flow on it. Answers from earlier carry over.
+
+A user can also paste their own Finviz URL. Run it as-is with `--url`.
+
 ## The 5 agents
 
 | Agent | File | Job |
 |---|---|---|
-| Researcher | `agents/researcher.md` | Finds the right ticker, asks the user questions, pulls data and news, builds the fact sheet. No opinions. |
+| Researcher | `agents/researcher.md` | Finds the right ticker, asks the user questions, runs screens, pulls data and news, builds the fact sheet. No opinions. |
 | Bull | `agents/bull.md` | Makes the strongest honest case to buy. |
 | Bear | `agents/bear.md` | Makes the strongest honest case against. |
 | AI Analyst | `agents/ai-analyst.md` | Judges how much the company depends on the AI trend and what an AI slowdown would do to it. |
@@ -36,6 +48,8 @@ Look at what tools you have and note it in the fact sheet:
 - **Web fetch or a browser** (Claude in Chrome, the built-in browser): optional. Use only for pages that search can't read well. See `utils/sources.md`.
 - **Subagents** (Agent or Task tool): optional. If you have them, run each agent as its own subagent. If not, play each role yourself, one at a time, in separate sections, and stay in role.
 - **Ask-user tool** (AskUserQuestion or similar): optional. If missing, ask in plain chat.
+
+- **Finviz** (for Find stocks mode): `scripts/finviz_screen.py` needs to reach finviz.com. If it's blocked, say so, give the user the Finviz link the script printed so they can open it themselves, and ask them to paste back the tickers they like.
 
 ### When the data scripts are blocked
 Cloud sandboxes often block Yahoo Finance. If `fetch_data.py` fails with a network or 403 error:

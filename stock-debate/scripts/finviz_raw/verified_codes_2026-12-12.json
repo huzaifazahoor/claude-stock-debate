@@ -1,0 +1,2971 @@
+{
+  "fa_divgrowth": [
+    {
+      "n": 1,
+      "label": "1 Year Positive",
+      "code": "1ypos"
+    },
+    {
+      "n": 2,
+      "label": "1 Year Over 5%",
+      "code": "1yo5"
+    },
+    {
+      "n": 3,
+      "label": "1 Year Over 10%",
+      "code": "1yo10"
+    },
+    {
+      "n": 4,
+      "label": "1 Year Over 15%",
+      "code": "1yo15"
+    },
+    {
+      "n": 5,
+      "label": "1 Year Over 20%",
+      "code": "1yo20"
+    },
+    {
+      "n": 6,
+      "label": "1 Year Over 25%",
+      "code": "1yo25"
+    },
+    {
+      "n": 7,
+      "label": "1 Year Over 30%",
+      "code": "1yo30"
+    },
+    {
+      "n": 8,
+      "label": "3 Years Positive",
+      "code": "3ypos"
+    },
+    {
+      "n": 9,
+      "label": "3 Years Over 5%",
+      "code": "3yo5"
+    },
+    {
+      "n": 10,
+      "label": "3 Years Over 10%",
+      "code": "3yo10"
+    },
+    {
+      "n": 11,
+      "label": "3 Years Over 15%",
+      "code": "3yo15"
+    },
+    {
+      "n": 12,
+      "label": "3 Years Over 20%",
+      "code": "3yo20"
+    },
+    {
+      "n": 13,
+      "label": "3 Years Over 25%",
+      "code": "3yo25"
+    },
+    {
+      "n": 14,
+      "label": "3 Years Over 30%",
+      "code": "3yo30"
+    },
+    {
+      "n": 15,
+      "label": "5 Years Positive",
+      "code": "5ypos"
+    },
+    {
+      "n": 16,
+      "label": "5 Years Over 5%",
+      "code": "5yo5"
+    },
+    {
+      "n": 17,
+      "label": "5 Years Over 10%",
+      "code": "5yo10"
+    },
+    {
+      "n": 18,
+      "label": "5 Years Over 15%",
+      "code": "5yo15"
+    },
+    {
+      "n": 19,
+      "label": "5 Years Over 20%",
+      "code": "5yo20"
+    },
+    {
+      "n": 20,
+      "label": "5 Years Over 25%",
+      "code": "5yo25"
+    },
+    {
+      "n": 21,
+      "label": "5 Years Over 30%",
+      "code": "5yo30"
+    },
+    {
+      "n": 22,
+      "label": "Growing 1+ Year",
+      "code": "cy1"
+    },
+    {
+      "n": 23,
+      "label": "Growing 2+ Years",
+      "code": "cy2"
+    },
+    {
+      "n": 24,
+      "label": "Growing 3+ Years",
+      "code": "cy3"
+    },
+    {
+      "n": 25,
+      "label": "Growing 4+ Years",
+      "code": "cy4"
+    },
+    {
+      "n": 26,
+      "label": "Growing 5+ Years",
+      "code": "cy5"
+    },
+    {
+      "n": 27,
+      "label": "Growing 6+ Years",
+      "code": "cy6"
+    },
+    {
+      "n": 28,
+      "label": "Growing 7+ Years",
+      "code": "cy7"
+    },
+    {
+      "n": 29,
+      "label": "Growing 8+ Years",
+      "code": "cy8"
+    },
+    {
+      "n": 30,
+      "label": "Growing 9+ Years",
+      "code": "cy9"
+    }
+  ],
+  "fa_epsrev": [
+    {
+      "n": 1,
+      "label": "Both positive (>0%)",
+      "code": "bp"
+    },
+    {
+      "n": 2,
+      "label": "Both met (0%)",
+      "code": "bm"
+    },
+    {
+      "n": 3,
+      "label": "Both negative (<0%)",
+      "code": "bn"
+    }
+  ],
+  "news_date": [
+    {
+      "n": 1,
+      "label": "Today",
+      "code": "today"
+    },
+    {
+      "n": 2,
+      "label": "Aftermarket Today",
+      "code": "todayafter"
+    },
+    {
+      "n": 3,
+      "label": "Since Yesterday",
+      "code": "sinceyesterday"
+    },
+    {
+      "n": 4,
+      "label": "Since the Aftermarket Yesterday",
+      "code": "sinceyesterdayafter"
+    },
+    {
+      "n": 5,
+      "label": "Yesterday",
+      "code": "yesterday"
+    },
+    {
+      "n": 6,
+      "label": "In the Aftermarket Yesterday",
+      "code": "yesterdayafter"
+    },
+    {
+      "n": 7,
+      "label": "In the last 5 minutes",
+      "code": "prevminutes5"
+    },
+    {
+      "n": 8,
+      "label": "In the last 30 minutes",
+      "code": "prevminutes30"
+    },
+    {
+      "n": 9,
+      "label": "In the last hour",
+      "code": "prevhours1"
+    },
+    {
+      "n": 10,
+      "label": "In the last 24 hours",
+      "code": "prevhours24"
+    },
+    {
+      "n": 11,
+      "label": "In the last 7 days",
+      "code": "prevdays7"
+    },
+    {
+      "n": 12,
+      "label": "In the last month",
+      "code": "prevmonth"
+    }
+  ],
+  "fa_evebitda": [
+    {
+      "n": 1,
+      "label": "Negative (<0)",
+      "code": "negative"
+    },
+    {
+      "n": 2,
+      "label": "Low (<15)",
+      "code": "low"
+    },
+    {
+      "n": 3,
+      "label": "Profitable (>0)",
+      "code": "profitable"
+    },
+    {
+      "n": 4,
+      "label": "High (>50)",
+      "code": "high"
+    },
+    {
+      "n": 5,
+      "label": "Under 5",
+      "code": "u5"
+    },
+    {
+      "n": 6,
+      "label": "Under 10",
+      "code": "u10"
+    },
+    {
+      "n": 7,
+      "label": "Under 15",
+      "code": "u15"
+    },
+    {
+      "n": 8,
+      "label": "Under 20",
+      "code": "u20"
+    },
+    {
+      "n": 9,
+      "label": "Under 25",
+      "code": "u25"
+    },
+    {
+      "n": 10,
+      "label": "Under 30",
+      "code": "u30"
+    },
+    {
+      "n": 11,
+      "label": "Under 35",
+      "code": "u35"
+    },
+    {
+      "n": 12,
+      "label": "Under 40",
+      "code": "u40"
+    },
+    {
+      "n": 13,
+      "label": "Under 45",
+      "code": "u45"
+    },
+    {
+      "n": 14,
+      "label": "Under 50",
+      "code": "u50"
+    },
+    {
+      "n": 15,
+      "label": "Over 5",
+      "code": "o5"
+    },
+    {
+      "n": 16,
+      "label": "Over 10",
+      "code": "o10"
+    },
+    {
+      "n": 17,
+      "label": "Over 15",
+      "code": "o15"
+    },
+    {
+      "n": 18,
+      "label": "Over 20",
+      "code": "o20"
+    },
+    {
+      "n": 19,
+      "label": "Over 25",
+      "code": "o25"
+    },
+    {
+      "n": 20,
+      "label": "Over 30",
+      "code": "o30"
+    },
+    {
+      "n": 21,
+      "label": "Over 35",
+      "code": "o35"
+    },
+    {
+      "n": 22,
+      "label": "Over 40",
+      "code": "o40"
+    },
+    {
+      "n": 23,
+      "label": "Over 45",
+      "code": "o45"
+    },
+    {
+      "n": 24,
+      "label": "Over 50",
+      "code": "o50"
+    }
+  ],
+  "fa_evsales": [
+    {
+      "n": 1,
+      "label": "Negative (<0)",
+      "code": "negative"
+    },
+    {
+      "n": 2,
+      "label": "Low (<1)",
+      "code": "low"
+    },
+    {
+      "n": 3,
+      "label": "Positive (>0)",
+      "code": "positive"
+    },
+    {
+      "n": 4,
+      "label": "High (>10)",
+      "code": "high"
+    },
+    {
+      "n": 5,
+      "label": "Under 1",
+      "code": "u1"
+    },
+    {
+      "n": 6,
+      "label": "Under 2",
+      "code": "u2"
+    },
+    {
+      "n": 7,
+      "label": "Under 3",
+      "code": "u3"
+    },
+    {
+      "n": 8,
+      "label": "Under 4",
+      "code": "u4"
+    },
+    {
+      "n": 9,
+      "label": "Under 5",
+      "code": "u5"
+    },
+    {
+      "n": 10,
+      "label": "Under 6",
+      "code": "u6"
+    },
+    {
+      "n": 11,
+      "label": "Under 7",
+      "code": "u7"
+    },
+    {
+      "n": 12,
+      "label": "Under 8",
+      "code": "u8"
+    },
+    {
+      "n": 13,
+      "label": "Under 9",
+      "code": "u9"
+    },
+    {
+      "n": 14,
+      "label": "Under 10",
+      "code": "u10"
+    },
+    {
+      "n": 15,
+      "label": "Over 1",
+      "code": "o1"
+    },
+    {
+      "n": 16,
+      "label": "Over 2",
+      "code": "o2"
+    },
+    {
+      "n": 17,
+      "label": "Over 3",
+      "code": "o3"
+    },
+    {
+      "n": 18,
+      "label": "Over 4",
+      "code": "o4"
+    },
+    {
+      "n": 19,
+      "label": "Over 5",
+      "code": "o5"
+    },
+    {
+      "n": 20,
+      "label": "Over 6",
+      "code": "o6"
+    },
+    {
+      "n": 21,
+      "label": "Over 7",
+      "code": "o7"
+    },
+    {
+      "n": 22,
+      "label": "Over 8",
+      "code": "o8"
+    },
+    {
+      "n": 23,
+      "label": "Over 9",
+      "code": "o9"
+    },
+    {
+      "n": 24,
+      "label": "Over 10",
+      "code": "o10"
+    }
+  ],
+  "ta_perf": [
+    {
+      "n": 2,
+      "label": "Today Up",
+      "code": "dup"
+    },
+    {
+      "n": 3,
+      "label": "Today Down",
+      "code": "ddown"
+    },
+    {
+      "n": 4,
+      "label": "Today -15%",
+      "code": "d15u"
+    },
+    {
+      "n": 5,
+      "label": "Today -10%",
+      "code": "d10u"
+    },
+    {
+      "n": 6,
+      "label": "Today -5%",
+      "code": "d5u"
+    },
+    {
+      "n": 7,
+      "label": "Today +5%",
+      "code": "d5o"
+    },
+    {
+      "n": 8,
+      "label": "Today +10%",
+      "code": "d10o"
+    },
+    {
+      "n": 9,
+      "label": "Today +15%",
+      "code": "d15o"
+    },
+    {
+      "n": 10,
+      "label": "Week -30%",
+      "code": "1w30u"
+    },
+    {
+      "n": 11,
+      "label": "Week -20%",
+      "code": "1w20u"
+    },
+    {
+      "n": 12,
+      "label": "Week -10%",
+      "code": "1w10u"
+    },
+    {
+      "n": 13,
+      "label": "Week Down",
+      "code": "1wdown"
+    },
+    {
+      "n": 14,
+      "label": "Week Up",
+      "code": "1wup"
+    },
+    {
+      "n": 15,
+      "label": "Week +10%",
+      "code": "1w10o"
+    },
+    {
+      "n": 16,
+      "label": "Week +20%",
+      "code": "1w20o"
+    },
+    {
+      "n": 17,
+      "label": "Week +30%",
+      "code": "1w30o"
+    },
+    {
+      "n": 18,
+      "label": "Month -50%",
+      "code": "4w50u"
+    },
+    {
+      "n": 19,
+      "label": "Month -30%",
+      "code": "4w30u"
+    },
+    {
+      "n": 20,
+      "label": "Month -20%",
+      "code": "4w20u"
+    },
+    {
+      "n": 21,
+      "label": "Month -10%",
+      "code": "4w10u"
+    },
+    {
+      "n": 22,
+      "label": "Month Down",
+      "code": "4wdown"
+    },
+    {
+      "n": 23,
+      "label": "Month Up",
+      "code": "4wup"
+    },
+    {
+      "n": 24,
+      "label": "Month +10%",
+      "code": "4w10o"
+    },
+    {
+      "n": 25,
+      "label": "Month +20%",
+      "code": "4w20o"
+    },
+    {
+      "n": 26,
+      "label": "Month +30%",
+      "code": "4w30o"
+    },
+    {
+      "n": 27,
+      "label": "Month +50%",
+      "code": "4w50o"
+    },
+    {
+      "n": 28,
+      "label": "MTD -50%",
+      "code": "mtd50u"
+    },
+    {
+      "n": 29,
+      "label": "MTD -30%",
+      "code": "mtd30u"
+    },
+    {
+      "n": 30,
+      "label": "MTD -20%",
+      "code": "mtd20u"
+    },
+    {
+      "n": 31,
+      "label": "MTD -10%",
+      "code": "mtd10u"
+    },
+    {
+      "n": 32,
+      "label": "MTD Down",
+      "code": "mtddown"
+    },
+    {
+      "n": 33,
+      "label": "MTD Up",
+      "code": "mtdup"
+    },
+    {
+      "n": 34,
+      "label": "MTD +10%",
+      "code": "mtd10o"
+    },
+    {
+      "n": 35,
+      "label": "MTD +20%",
+      "code": "mtd20o"
+    },
+    {
+      "n": 36,
+      "label": "MTD +30%",
+      "code": "mtd30o"
+    },
+    {
+      "n": 37,
+      "label": "MTD +50%",
+      "code": "mtd50o"
+    },
+    {
+      "n": 38,
+      "label": "Quarter -50%",
+      "code": "13w50u"
+    },
+    {
+      "n": 39,
+      "label": "Quarter -30%",
+      "code": "13w30u"
+    },
+    {
+      "n": 40,
+      "label": "Quarter -20%",
+      "code": "13w20u"
+    },
+    {
+      "n": 41,
+      "label": "Quarter -10%",
+      "code": "13w10u"
+    },
+    {
+      "n": 42,
+      "label": "Quarter Down",
+      "code": "13wdown"
+    },
+    {
+      "n": 43,
+      "label": "Quarter Up",
+      "code": "13wup"
+    },
+    {
+      "n": 44,
+      "label": "Quarter +10%",
+      "code": "13w10o"
+    },
+    {
+      "n": 45,
+      "label": "Quarter +20%",
+      "code": "13w20o"
+    },
+    {
+      "n": 46,
+      "label": "Quarter +30%",
+      "code": "13w30o"
+    },
+    {
+      "n": 47,
+      "label": "Quarter +50%",
+      "code": "13w50o"
+    },
+    {
+      "n": 48,
+      "label": "Half -75%",
+      "code": "26w75u"
+    },
+    {
+      "n": 49,
+      "label": "Half -50%",
+      "code": "26w50u"
+    },
+    {
+      "n": 50,
+      "label": "Half -30%",
+      "code": "26w30u"
+    },
+    {
+      "n": 51,
+      "label": "Half -20%",
+      "code": "26w20u"
+    },
+    {
+      "n": 52,
+      "label": "Half -10%",
+      "code": "26w10u"
+    },
+    {
+      "n": 53,
+      "label": "Half Down",
+      "code": "26wdown"
+    },
+    {
+      "n": 54,
+      "label": "Half Up",
+      "code": "26wup"
+    },
+    {
+      "n": 55,
+      "label": "Half +10%",
+      "code": "26w10o"
+    },
+    {
+      "n": 56,
+      "label": "Half +20%",
+      "code": "26w20o"
+    },
+    {
+      "n": 57,
+      "label": "Half +30%",
+      "code": "26w30o"
+    },
+    {
+      "n": 58,
+      "label": "Half +50%",
+      "code": "26w50o"
+    },
+    {
+      "n": 59,
+      "label": "Half +100%",
+      "code": "26w100o"
+    },
+    {
+      "n": 60,
+      "label": "YTD -75%",
+      "code": "ytd75u"
+    },
+    {
+      "n": 61,
+      "label": "YTD -50%",
+      "code": "ytd50u"
+    },
+    {
+      "n": 62,
+      "label": "YTD -30%",
+      "code": "ytd30u"
+    },
+    {
+      "n": 63,
+      "label": "YTD -20%",
+      "code": "ytd20u"
+    },
+    {
+      "n": 64,
+      "label": "YTD -10%",
+      "code": "ytd10u"
+    },
+    {
+      "n": 65,
+      "label": "YTD -5%",
+      "code": "ytd5u"
+    },
+    {
+      "n": 66,
+      "label": "YTD Down",
+      "code": "ytddown"
+    },
+    {
+      "n": 67,
+      "label": "YTD Up",
+      "code": "ytdup"
+    },
+    {
+      "n": 68,
+      "label": "YTD +5%",
+      "code": "ytd5o"
+    },
+    {
+      "n": 69,
+      "label": "YTD +10%",
+      "code": "ytd10o"
+    },
+    {
+      "n": 70,
+      "label": "YTD +20%",
+      "code": "ytd20o"
+    },
+    {
+      "n": 71,
+      "label": "YTD +30%",
+      "code": "ytd30o"
+    },
+    {
+      "n": 72,
+      "label": "YTD +50%",
+      "code": "ytd50o"
+    },
+    {
+      "n": 73,
+      "label": "YTD +100%",
+      "code": "ytd100o"
+    },
+    {
+      "n": 74,
+      "label": "Year -75%",
+      "code": "52w75u"
+    },
+    {
+      "n": 75,
+      "label": "Year -50%",
+      "code": "52w50u"
+    },
+    {
+      "n": 76,
+      "label": "Year -30%",
+      "code": "52w30u"
+    },
+    {
+      "n": 77,
+      "label": "Year -20%",
+      "code": "52w20u"
+    },
+    {
+      "n": 78,
+      "label": "Year -10%",
+      "code": "52w10u"
+    },
+    {
+      "n": 79,
+      "label": "Year Down",
+      "code": "52wdown"
+    },
+    {
+      "n": 80,
+      "label": "Year Up",
+      "code": "52wup"
+    },
+    {
+      "n": 81,
+      "label": "Year +10%",
+      "code": "52w10o"
+    },
+    {
+      "n": 82,
+      "label": "Year +20%",
+      "code": "52w20o"
+    },
+    {
+      "n": 83,
+      "label": "Year +30%",
+      "code": "52w30o"
+    },
+    {
+      "n": 84,
+      "label": "Year +50%",
+      "code": "52w50o"
+    },
+    {
+      "n": 85,
+      "label": "Year +100%",
+      "code": "52w100o"
+    },
+    {
+      "n": 86,
+      "label": "Year +200%",
+      "code": "52w200o"
+    },
+    {
+      "n": 87,
+      "label": "Year +300%",
+      "code": "52w300o"
+    },
+    {
+      "n": 88,
+      "label": "Year +500%",
+      "code": "52w500o"
+    },
+    {
+      "n": 89,
+      "label": "3 Years -90%",
+      "code": "3y90u"
+    },
+    {
+      "n": 90,
+      "label": "3 Years -75%",
+      "code": "3y75u"
+    },
+    {
+      "n": 91,
+      "label": "3 Years -50%",
+      "code": "3y50u"
+    },
+    {
+      "n": 92,
+      "label": "3 Years -30%",
+      "code": "3y30u"
+    },
+    {
+      "n": 93,
+      "label": "3 Years -20%",
+      "code": "3y20u"
+    },
+    {
+      "n": 94,
+      "label": "3 Years -10%",
+      "code": "3y10u"
+    },
+    {
+      "n": 95,
+      "label": "3 Years Down",
+      "code": "3ydown"
+    },
+    {
+      "n": 96,
+      "label": "3 Years Up",
+      "code": "3yup"
+    },
+    {
+      "n": 97,
+      "label": "3 Years +10%",
+      "code": "3y10o"
+    },
+    {
+      "n": 98,
+      "label": "3 Years +20%",
+      "code": "3y20o"
+    },
+    {
+      "n": 99,
+      "label": "3 Years +30%",
+      "code": "3y30o"
+    },
+    {
+      "n": 100,
+      "label": "3 Years +50%",
+      "code": "3y50o"
+    },
+    {
+      "n": 101,
+      "label": "3 Years +100%",
+      "code": "3y100o"
+    },
+    {
+      "n": 102,
+      "label": "3 Years +200%",
+      "code": "3y200o"
+    },
+    {
+      "n": 103,
+      "label": "3 Years +300%",
+      "code": "3y300o"
+    },
+    {
+      "n": 104,
+      "label": "3 Years +500%",
+      "code": "3y500o"
+    },
+    {
+      "n": 105,
+      "label": "3 Years +1000%",
+      "code": "3y1000o"
+    },
+    {
+      "n": 106,
+      "label": "5 Years -90%",
+      "code": "5y90u"
+    },
+    {
+      "n": 107,
+      "label": "5 Years -75%",
+      "code": "5y75u"
+    },
+    {
+      "n": 108,
+      "label": "5 Years -50%",
+      "code": "5y50u"
+    },
+    {
+      "n": 109,
+      "label": "5 Years -30%",
+      "code": "5y30u"
+    },
+    {
+      "n": 110,
+      "label": "5 Years -20%",
+      "code": "5y20u"
+    },
+    {
+      "n": 111,
+      "label": "5 Years -10%",
+      "code": "5y10u"
+    },
+    {
+      "n": 112,
+      "label": "5 Years Down",
+      "code": "5ydown"
+    },
+    {
+      "n": 113,
+      "label": "5 Years Up",
+      "code": "5yup"
+    },
+    {
+      "n": 114,
+      "label": "5 Years +10%",
+      "code": "5y10o"
+    },
+    {
+      "n": 115,
+      "label": "5 Years +20%",
+      "code": "5y20o"
+    },
+    {
+      "n": 116,
+      "label": "5 Years +30%",
+      "code": "5y30o"
+    },
+    {
+      "n": 117,
+      "label": "5 Years +50%",
+      "code": "5y50o"
+    },
+    {
+      "n": 118,
+      "label": "5 Years +100%",
+      "code": "5y100o"
+    },
+    {
+      "n": 119,
+      "label": "5 Years +200%",
+      "code": "5y200o"
+    }
+  ],
+  "ta_perf2": [
+    {
+      "n": 2,
+      "label": "Today Up",
+      "code": "dup"
+    },
+    {
+      "n": 3,
+      "label": "Today Down",
+      "code": "ddown"
+    },
+    {
+      "n": 4,
+      "label": "Today -15%",
+      "code": "d15u"
+    },
+    {
+      "n": 5,
+      "label": "Today -10%",
+      "code": "d10u"
+    },
+    {
+      "n": 6,
+      "label": "Today -5%",
+      "code": "d5u"
+    },
+    {
+      "n": 7,
+      "label": "Today +5%",
+      "code": "d5o"
+    },
+    {
+      "n": 8,
+      "label": "Today +10%",
+      "code": "d10o"
+    },
+    {
+      "n": 9,
+      "label": "Today +15%",
+      "code": "d15o"
+    },
+    {
+      "n": 10,
+      "label": "Week -30%",
+      "code": "1w30u"
+    },
+    {
+      "n": 11,
+      "label": "Week -20%",
+      "code": "1w20u"
+    },
+    {
+      "n": 12,
+      "label": "Week -10%",
+      "code": "1w10u"
+    },
+    {
+      "n": 13,
+      "label": "Week Down",
+      "code": "1wdown"
+    },
+    {
+      "n": 14,
+      "label": "Week Up",
+      "code": "1wup"
+    },
+    {
+      "n": 15,
+      "label": "Week +10%",
+      "code": "1w10o"
+    },
+    {
+      "n": 16,
+      "label": "Week +20%",
+      "code": "1w20o"
+    },
+    {
+      "n": 17,
+      "label": "Week +30%",
+      "code": "1w30o"
+    },
+    {
+      "n": 18,
+      "label": "Month -50%",
+      "code": "4w50u"
+    },
+    {
+      "n": 19,
+      "label": "Month -30%",
+      "code": "4w30u"
+    },
+    {
+      "n": 20,
+      "label": "Month -20%",
+      "code": "4w20u"
+    },
+    {
+      "n": 21,
+      "label": "Month -10%",
+      "code": "4w10u"
+    },
+    {
+      "n": 22,
+      "label": "Month Down",
+      "code": "4wdown"
+    },
+    {
+      "n": 23,
+      "label": "Month Up",
+      "code": "4wup"
+    },
+    {
+      "n": 24,
+      "label": "Month +10%",
+      "code": "4w10o"
+    },
+    {
+      "n": 25,
+      "label": "Month +20%",
+      "code": "4w20o"
+    },
+    {
+      "n": 26,
+      "label": "Month +30%",
+      "code": "4w30o"
+    },
+    {
+      "n": 27,
+      "label": "Month +50%",
+      "code": "4w50o"
+    },
+    {
+      "n": 28,
+      "label": "MTD -50%",
+      "code": "mtd50u"
+    },
+    {
+      "n": 29,
+      "label": "MTD -30%",
+      "code": "mtd30u"
+    },
+    {
+      "n": 30,
+      "label": "MTD -20%",
+      "code": "mtd20u"
+    },
+    {
+      "n": 31,
+      "label": "MTD -10%",
+      "code": "mtd10u"
+    },
+    {
+      "n": 32,
+      "label": "MTD Down",
+      "code": "mtddown"
+    },
+    {
+      "n": 33,
+      "label": "MTD Up",
+      "code": "mtdup"
+    },
+    {
+      "n": 34,
+      "label": "MTD +10%",
+      "code": "mtd10o"
+    },
+    {
+      "n": 35,
+      "label": "MTD +20%",
+      "code": "mtd20o"
+    },
+    {
+      "n": 36,
+      "label": "MTD +30%",
+      "code": "mtd30o"
+    },
+    {
+      "n": 37,
+      "label": "MTD +50%",
+      "code": "mtd50o"
+    },
+    {
+      "n": 38,
+      "label": "Quarter -50%",
+      "code": "13w50u"
+    },
+    {
+      "n": 39,
+      "label": "Quarter -30%",
+      "code": "13w30u"
+    },
+    {
+      "n": 40,
+      "label": "Quarter -20%",
+      "code": "13w20u"
+    },
+    {
+      "n": 41,
+      "label": "Quarter -10%",
+      "code": "13w10u"
+    },
+    {
+      "n": 42,
+      "label": "Quarter Down",
+      "code": "13wdown"
+    },
+    {
+      "n": 43,
+      "label": "Quarter Up",
+      "code": "13wup"
+    },
+    {
+      "n": 44,
+      "label": "Quarter +10%",
+      "code": "13w10o"
+    },
+    {
+      "n": 45,
+      "label": "Quarter +20%",
+      "code": "13w20o"
+    },
+    {
+      "n": 46,
+      "label": "Quarter +30%",
+      "code": "13w30o"
+    },
+    {
+      "n": 47,
+      "label": "Quarter +50%",
+      "code": "13w50o"
+    },
+    {
+      "n": 48,
+      "label": "Half -75%",
+      "code": "26w75u"
+    },
+    {
+      "n": 49,
+      "label": "Half -50%",
+      "code": "26w50u"
+    },
+    {
+      "n": 50,
+      "label": "Half -30%",
+      "code": "26w30u"
+    },
+    {
+      "n": 51,
+      "label": "Half -20%",
+      "code": "26w20u"
+    },
+    {
+      "n": 52,
+      "label": "Half -10%",
+      "code": "26w10u"
+    },
+    {
+      "n": 53,
+      "label": "Half Down",
+      "code": "26wdown"
+    },
+    {
+      "n": 54,
+      "label": "Half Up",
+      "code": "26wup"
+    },
+    {
+      "n": 55,
+      "label": "Half +10%",
+      "code": "26w10o"
+    },
+    {
+      "n": 56,
+      "label": "Half +20%",
+      "code": "26w20o"
+    },
+    {
+      "n": 57,
+      "label": "Half +30%",
+      "code": "26w30o"
+    },
+    {
+      "n": 58,
+      "label": "Half +50%",
+      "code": "26w50o"
+    },
+    {
+      "n": 59,
+      "label": "Half +100%",
+      "code": "26w100o"
+    },
+    {
+      "n": 60,
+      "label": "YTD -75%",
+      "code": "ytd75u"
+    },
+    {
+      "n": 61,
+      "label": "YTD -50%",
+      "code": "ytd50u"
+    },
+    {
+      "n": 62,
+      "label": "YTD -30%",
+      "code": "ytd30u"
+    },
+    {
+      "n": 63,
+      "label": "YTD -20%",
+      "code": "ytd20u"
+    },
+    {
+      "n": 64,
+      "label": "YTD -10%",
+      "code": "ytd10u"
+    },
+    {
+      "n": 65,
+      "label": "YTD -5%",
+      "code": "ytd5u"
+    },
+    {
+      "n": 66,
+      "label": "YTD Down",
+      "code": "ytddown"
+    },
+    {
+      "n": 67,
+      "label": "YTD Up",
+      "code": "ytdup"
+    },
+    {
+      "n": 68,
+      "label": "YTD +5%",
+      "code": "ytd5o"
+    },
+    {
+      "n": 69,
+      "label": "YTD +10%",
+      "code": "ytd10o"
+    },
+    {
+      "n": 70,
+      "label": "YTD +20%",
+      "code": "ytd20o"
+    },
+    {
+      "n": 71,
+      "label": "YTD +30%",
+      "code": "ytd30o"
+    },
+    {
+      "n": 72,
+      "label": "YTD +50%",
+      "code": "ytd50o"
+    },
+    {
+      "n": 73,
+      "label": "YTD +100%",
+      "code": "ytd100o"
+    },
+    {
+      "n": 74,
+      "label": "Year -75%",
+      "code": "52w75u"
+    },
+    {
+      "n": 75,
+      "label": "Year -50%",
+      "code": "52w50u"
+    },
+    {
+      "n": 76,
+      "label": "Year -30%",
+      "code": "52w30u"
+    },
+    {
+      "n": 77,
+      "label": "Year -20%",
+      "code": "52w20u"
+    },
+    {
+      "n": 78,
+      "label": "Year -10%",
+      "code": "52w10u"
+    },
+    {
+      "n": 79,
+      "label": "Year Down",
+      "code": "52wdown"
+    },
+    {
+      "n": 80,
+      "label": "Year Up",
+      "code": "52wup"
+    },
+    {
+      "n": 81,
+      "label": "Year +10%",
+      "code": "52w10o"
+    },
+    {
+      "n": 82,
+      "label": "Year +20%",
+      "code": "52w20o"
+    },
+    {
+      "n": 83,
+      "label": "Year +30%",
+      "code": "52w30o"
+    },
+    {
+      "n": 84,
+      "label": "Year +50%",
+      "code": "52w50o"
+    },
+    {
+      "n": 85,
+      "label": "Year +100%",
+      "code": "52w100o"
+    },
+    {
+      "n": 86,
+      "label": "Year +200%",
+      "code": "52w200o"
+    },
+    {
+      "n": 87,
+      "label": "Year +300%",
+      "code": "52w300o"
+    },
+    {
+      "n": 88,
+      "label": "Year +500%",
+      "code": "52w500o"
+    },
+    {
+      "n": 89,
+      "label": "3 Years -90%",
+      "code": "3y90u"
+    },
+    {
+      "n": 90,
+      "label": "3 Years -75%",
+      "code": "3y75u"
+    },
+    {
+      "n": 91,
+      "label": "3 Years -50%",
+      "code": "3y50u"
+    },
+    {
+      "n": 92,
+      "label": "3 Years -30%",
+      "code": "3y30u"
+    },
+    {
+      "n": 93,
+      "label": "3 Years -20%",
+      "code": "3y20u"
+    },
+    {
+      "n": 94,
+      "label": "3 Years -10%",
+      "code": "3y10u"
+    },
+    {
+      "n": 95,
+      "label": "3 Years Down",
+      "code": "3ydown"
+    },
+    {
+      "n": 96,
+      "label": "3 Years Up",
+      "code": "3yup"
+    },
+    {
+      "n": 97,
+      "label": "3 Years +10%",
+      "code": "3y10o"
+    },
+    {
+      "n": 98,
+      "label": "3 Years +20%",
+      "code": "3y20o"
+    },
+    {
+      "n": 99,
+      "label": "3 Years +30%",
+      "code": "3y30o"
+    },
+    {
+      "n": 100,
+      "label": "3 Years +50%",
+      "code": "3y50o"
+    },
+    {
+      "n": 101,
+      "label": "3 Years +100%",
+      "code": "3y100o"
+    },
+    {
+      "n": 102,
+      "label": "3 Years +200%",
+      "code": "3y200o"
+    },
+    {
+      "n": 103,
+      "label": "3 Years +300%",
+      "code": "3y300o"
+    },
+    {
+      "n": 104,
+      "label": "3 Years +500%",
+      "code": "3y500o"
+    },
+    {
+      "n": 105,
+      "label": "3 Years +1000%",
+      "code": "3y1000o"
+    },
+    {
+      "n": 106,
+      "label": "5 Years -90%",
+      "code": "5y90u"
+    },
+    {
+      "n": 107,
+      "label": "5 Years -75%",
+      "code": "5y75u"
+    },
+    {
+      "n": 108,
+      "label": "5 Years -50%",
+      "code": "5y50u"
+    },
+    {
+      "n": 109,
+      "label": "5 Years -30%",
+      "code": "5y30u"
+    },
+    {
+      "n": 110,
+      "label": "5 Years -20%",
+      "code": "5y20u"
+    },
+    {
+      "n": 111,
+      "label": "5 Years -10%",
+      "code": "5y10u"
+    },
+    {
+      "n": 112,
+      "label": "5 Years Down",
+      "code": "5ydown"
+    },
+    {
+      "n": 113,
+      "label": "5 Years Up",
+      "code": "5yup"
+    },
+    {
+      "n": 114,
+      "label": "5 Years +10%",
+      "code": "5y10o"
+    },
+    {
+      "n": 115,
+      "label": "5 Years +20%",
+      "code": "5y20o"
+    },
+    {
+      "n": 116,
+      "label": "5 Years +30%",
+      "code": "5y30o"
+    },
+    {
+      "n": 117,
+      "label": "5 Years +50%",
+      "code": "5y50o"
+    },
+    {
+      "n": 118,
+      "label": "5 Years +100%",
+      "code": "5y100o"
+    },
+    {
+      "n": 119,
+      "label": "5 Years +200%",
+      "code": "5y200o"
+    }
+  ],
+  "fa_eps3years": [
+    {
+      "n": 1,
+      "label": "Negative (<0%)",
+      "code": "neg"
+    },
+    {
+      "n": 2,
+      "label": "Positive (>0%)",
+      "code": "pos"
+    },
+    {
+      "n": 3,
+      "label": "Positive Low (0-10%)",
+      "code": "poslow"
+    },
+    {
+      "n": 4,
+      "label": "High (>25%)",
+      "code": "high"
+    },
+    {
+      "n": 5,
+      "label": "Under 5%",
+      "code": "u5"
+    },
+    {
+      "n": 6,
+      "label": "Under 10%",
+      "code": "u10"
+    },
+    {
+      "n": 7,
+      "label": "Under 15%",
+      "code": "u15"
+    },
+    {
+      "n": 8,
+      "label": "Under 20%",
+      "code": "u20"
+    },
+    {
+      "n": 9,
+      "label": "Under 25%",
+      "code": "u25"
+    },
+    {
+      "n": 10,
+      "label": "Under 30%",
+      "code": "u30"
+    },
+    {
+      "n": 11,
+      "label": "Over 5%",
+      "code": "o5"
+    },
+    {
+      "n": 12,
+      "label": "Over 10%",
+      "code": "o10"
+    },
+    {
+      "n": 13,
+      "label": "Over 15%",
+      "code": "o15"
+    },
+    {
+      "n": 14,
+      "label": "Over 20%",
+      "code": "o20"
+    },
+    {
+      "n": 15,
+      "label": "Over 25%",
+      "code": "o25"
+    },
+    {
+      "n": 16,
+      "label": "Over 30%",
+      "code": "o30"
+    }
+  ],
+  "fa_sales3years": [
+    {
+      "n": 1,
+      "label": "Negative (<0%)",
+      "code": "neg"
+    },
+    {
+      "n": 2,
+      "label": "Positive (>0%)",
+      "code": "pos"
+    },
+    {
+      "n": 3,
+      "label": "Positive Low (0-10%)",
+      "code": "poslow"
+    },
+    {
+      "n": 4,
+      "label": "High (>25%)",
+      "code": "high"
+    },
+    {
+      "n": 5,
+      "label": "Under 5%",
+      "code": "u5"
+    },
+    {
+      "n": 6,
+      "label": "Under 10%",
+      "code": "u10"
+    },
+    {
+      "n": 7,
+      "label": "Under 15%",
+      "code": "u15"
+    },
+    {
+      "n": 8,
+      "label": "Under 20%",
+      "code": "u20"
+    },
+    {
+      "n": 9,
+      "label": "Under 25%",
+      "code": "u25"
+    },
+    {
+      "n": 10,
+      "label": "Under 30%",
+      "code": "u30"
+    },
+    {
+      "n": 11,
+      "label": "Over 5%",
+      "code": "o5"
+    },
+    {
+      "n": 12,
+      "label": "Over 10%",
+      "code": "o10"
+    },
+    {
+      "n": 13,
+      "label": "Over 15%",
+      "code": "o15"
+    },
+    {
+      "n": 14,
+      "label": "Over 20%",
+      "code": "o20"
+    },
+    {
+      "n": 15,
+      "label": "Over 25%",
+      "code": "o25"
+    },
+    {
+      "n": 16,
+      "label": "Over 30%",
+      "code": "o30"
+    }
+  ],
+  "fa_salesyoyttm": [
+    {
+      "n": 1,
+      "label": "Negative (<0%)",
+      "code": "neg"
+    },
+    {
+      "n": 2,
+      "label": "Positive (>0%)",
+      "code": "pos"
+    },
+    {
+      "n": 3,
+      "label": "Positive Low (0-10%)",
+      "code": "poslow"
+    },
+    {
+      "n": 4,
+      "label": "High (>25%)",
+      "code": "high"
+    },
+    {
+      "n": 5,
+      "label": "Under 5%",
+      "code": "u5"
+    },
+    {
+      "n": 6,
+      "label": "Under 10%",
+      "code": "u10"
+    },
+    {
+      "n": 7,
+      "label": "Under 15%",
+      "code": "u15"
+    },
+    {
+      "n": 8,
+      "label": "Under 20%",
+      "code": "u20"
+    },
+    {
+      "n": 9,
+      "label": "Under 25%",
+      "code": "u25"
+    },
+    {
+      "n": 10,
+      "label": "Under 30%",
+      "code": "u30"
+    },
+    {
+      "n": 11,
+      "label": "Over 5%",
+      "code": "o5"
+    },
+    {
+      "n": 12,
+      "label": "Over 10%",
+      "code": "o10"
+    },
+    {
+      "n": 13,
+      "label": "Over 15%",
+      "code": "o15"
+    },
+    {
+      "n": 14,
+      "label": "Over 20%",
+      "code": "o20"
+    },
+    {
+      "n": 15,
+      "label": "Over 25%",
+      "code": "o25"
+    },
+    {
+      "n": 16,
+      "label": "Over 30%",
+      "code": "o30"
+    }
+  ],
+  "ta_alltime": [
+    {
+      "n": 1,
+      "label": "New High",
+      "code": "nh"
+    },
+    {
+      "n": 2,
+      "label": "New Low",
+      "code": "nl"
+    },
+    {
+      "n": 3,
+      "label": "5% or more below High",
+      "code": "b5h"
+    },
+    {
+      "n": 4,
+      "label": "10% or more below High",
+      "code": "b10h"
+    },
+    {
+      "n": 5,
+      "label": "15% or more below High",
+      "code": "b15h"
+    },
+    {
+      "n": 6,
+      "label": "20% or more below High",
+      "code": "b20h"
+    },
+    {
+      "n": 7,
+      "label": "30% or more below High",
+      "code": "b30h"
+    },
+    {
+      "n": 8,
+      "label": "40% or more below High",
+      "code": "b40h"
+    },
+    {
+      "n": 9,
+      "label": "50% or more below High",
+      "code": "b50h"
+    },
+    {
+      "n": 10,
+      "label": "60% or more below High",
+      "code": "b60h"
+    },
+    {
+      "n": 11,
+      "label": "70% or more below High",
+      "code": "b70h"
+    },
+    {
+      "n": 12,
+      "label": "80% or more below High",
+      "code": "b80h"
+    },
+    {
+      "n": 13,
+      "label": "90% or more below High",
+      "code": "b90h"
+    },
+    {
+      "n": 14,
+      "label": "0-3% below High",
+      "code": "b0to3h"
+    },
+    {
+      "n": 15,
+      "label": "0-5% below High",
+      "code": "b0to5h"
+    },
+    {
+      "n": 16,
+      "label": "0-10% below High",
+      "code": "b0to10h"
+    },
+    {
+      "n": 17,
+      "label": "5% or more above Low",
+      "code": "a5h"
+    },
+    {
+      "n": 18,
+      "label": "10% or more above Low",
+      "code": "a10h"
+    },
+    {
+      "n": 19,
+      "label": "15% or more above Low",
+      "code": "a15h"
+    },
+    {
+      "n": 20,
+      "label": "20% or more above Low",
+      "code": "a20h"
+    },
+    {
+      "n": 21,
+      "label": "30% or more above Low",
+      "code": "a30h"
+    },
+    {
+      "n": 22,
+      "label": "40% or more above Low",
+      "code": "a40h"
+    },
+    {
+      "n": 23,
+      "label": "50% or more above Low",
+      "code": "a50h"
+    },
+    {
+      "n": 24,
+      "label": "60% or more above Low",
+      "code": "a60h"
+    },
+    {
+      "n": 25,
+      "label": "70% or more above Low",
+      "code": "a70h"
+    },
+    {
+      "n": 26,
+      "label": "80% or more above Low",
+      "code": "a80h"
+    },
+    {
+      "n": 27,
+      "label": "90% or more above Low",
+      "code": "a90h"
+    },
+    {
+      "n": 28,
+      "label": "100% or more above Low",
+      "code": "a100h"
+    },
+    {
+      "n": 29,
+      "label": "120% or more above Low",
+      "code": "a120h"
+    },
+    {
+      "n": 30,
+      "label": "150% or more above Low",
+      "code": "a150h"
+    },
+    {
+      "n": 31,
+      "label": "200% or more above Low",
+      "code": "a200h"
+    },
+    {
+      "n": 32,
+      "label": "300% or more above Low",
+      "code": "a300h"
+    },
+    {
+      "n": 33,
+      "label": "500% or more above Low",
+      "code": "a500h"
+    },
+    {
+      "n": 34,
+      "label": "0-3% above Low",
+      "code": "a0to3h"
+    },
+    {
+      "n": 35,
+      "label": "0-5% above Low",
+      "code": "a0to5h"
+    },
+    {
+      "n": 36,
+      "label": "0-10% above Low",
+      "code": "a0to10h"
+    }
+  ],
+  "ta_volatility": [
+    {
+      "n": 1,
+      "label": "Week - Over 2%",
+      "code": "wo2"
+    },
+    {
+      "n": 2,
+      "label": "Week - Over 3%",
+      "code": "wo3"
+    },
+    {
+      "n": 3,
+      "label": "Week - Over 4%",
+      "code": "wo4"
+    },
+    {
+      "n": 4,
+      "label": "Week - Over 5%",
+      "code": "wo5"
+    },
+    {
+      "n": 5,
+      "label": "Week - Over 6%",
+      "code": "wo6"
+    },
+    {
+      "n": 6,
+      "label": "Week - Over 7%",
+      "code": "wo7"
+    },
+    {
+      "n": 7,
+      "label": "Week - Over 8%",
+      "code": "wo8"
+    },
+    {
+      "n": 8,
+      "label": "Week - Over 9%",
+      "code": "wo9"
+    },
+    {
+      "n": 9,
+      "label": "Week - Over 10%",
+      "code": "wo10"
+    },
+    {
+      "n": 10,
+      "label": "Week - Over 12%",
+      "code": "wo12"
+    },
+    {
+      "n": 11,
+      "label": "Week - Over 15%",
+      "code": "wo15"
+    },
+    {
+      "n": 12,
+      "label": "Month - Over 2%",
+      "code": "mo2"
+    },
+    {
+      "n": 13,
+      "label": "Month - Over 3%",
+      "code": "mo3"
+    },
+    {
+      "n": 14,
+      "label": "Month - Over 4%",
+      "code": "mo4"
+    },
+    {
+      "n": 15,
+      "label": "Month - Over 5%",
+      "code": "mo5"
+    },
+    {
+      "n": 16,
+      "label": "Month - Over 6%",
+      "code": "mo6"
+    },
+    {
+      "n": 17,
+      "label": "Month - Over 7%",
+      "code": "mo7"
+    },
+    {
+      "n": 18,
+      "label": "Month - Over 8%",
+      "code": "mo8"
+    },
+    {
+      "n": 19,
+      "label": "Month - Over 9%",
+      "code": "mo9"
+    },
+    {
+      "n": 20,
+      "label": "Month - Over 10%",
+      "code": "mo10"
+    },
+    {
+      "n": 21,
+      "label": "Month - Over 12%",
+      "code": "mo12"
+    },
+    {
+      "n": 22,
+      "label": "Month - Over 15%",
+      "code": "mo15"
+    }
+  ],
+  "fa_roa": [
+    {
+      "n": 1,
+      "label": "Positive (>0%)",
+      "code": "pos"
+    },
+    {
+      "n": 2,
+      "label": "Negative (<0%)",
+      "code": "neg"
+    },
+    {
+      "n": 3,
+      "label": "Very Positive (>15%)",
+      "code": "verypos"
+    },
+    {
+      "n": 4,
+      "label": "Very Negative (<-15%)",
+      "code": "veryneg"
+    },
+    {
+      "n": 5,
+      "label": "Under -50%",
+      "code": "u-50"
+    },
+    {
+      "n": 6,
+      "label": "Under -45%",
+      "code": "u-45"
+    },
+    {
+      "n": 7,
+      "label": "Under -40%",
+      "code": "u-40"
+    },
+    {
+      "n": 8,
+      "label": "Under -35%",
+      "code": "u-35"
+    },
+    {
+      "n": 9,
+      "label": "Under -30%",
+      "code": "u-30"
+    },
+    {
+      "n": 10,
+      "label": "Under -25%",
+      "code": "u-25"
+    },
+    {
+      "n": 11,
+      "label": "Under -20%",
+      "code": "u-20"
+    },
+    {
+      "n": 12,
+      "label": "Under -15%",
+      "code": "u-15"
+    },
+    {
+      "n": 13,
+      "label": "Under -10%",
+      "code": "u-10"
+    },
+    {
+      "n": 14,
+      "label": "Under -5%",
+      "code": "u-5"
+    },
+    {
+      "n": 15,
+      "label": "Over +5%",
+      "code": "o5"
+    },
+    {
+      "n": 16,
+      "label": "Over +10%",
+      "code": "o10"
+    },
+    {
+      "n": 17,
+      "label": "Over +15%",
+      "code": "o15"
+    },
+    {
+      "n": 18,
+      "label": "Over +20%",
+      "code": "o20"
+    },
+    {
+      "n": 19,
+      "label": "Over +25%",
+      "code": "o25"
+    },
+    {
+      "n": 20,
+      "label": "Over +30%",
+      "code": "o30"
+    },
+    {
+      "n": 21,
+      "label": "Over +35%",
+      "code": "o35"
+    },
+    {
+      "n": 22,
+      "label": "Over +40%",
+      "code": "o40"
+    },
+    {
+      "n": 23,
+      "label": "Over +45%",
+      "code": "o45"
+    },
+    {
+      "n": 24,
+      "label": "Over +50%",
+      "code": "o50"
+    }
+  ],
+  "fa_roe": [
+    {
+      "n": 1,
+      "label": "Positive (>0%)",
+      "code": "pos"
+    },
+    {
+      "n": 2,
+      "label": "Negative (<0%)",
+      "code": "neg"
+    },
+    {
+      "n": 3,
+      "label": "Very Positive (>30%)",
+      "code": "verypos"
+    },
+    {
+      "n": 4,
+      "label": "Very Negative (<-15%)",
+      "code": "veryneg"
+    },
+    {
+      "n": 5,
+      "label": "Under -50%",
+      "code": "u-50"
+    },
+    {
+      "n": 6,
+      "label": "Under -45%",
+      "code": "u-45"
+    },
+    {
+      "n": 7,
+      "label": "Under -40%",
+      "code": "u-40"
+    },
+    {
+      "n": 8,
+      "label": "Under -35%",
+      "code": "u-35"
+    },
+    {
+      "n": 9,
+      "label": "Under -30%",
+      "code": "u-30"
+    },
+    {
+      "n": 10,
+      "label": "Under -25%",
+      "code": "u-25"
+    },
+    {
+      "n": 11,
+      "label": "Under -20%",
+      "code": "u-20"
+    },
+    {
+      "n": 12,
+      "label": "Under -15%",
+      "code": "u-15"
+    },
+    {
+      "n": 13,
+      "label": "Under -10%",
+      "code": "u-10"
+    },
+    {
+      "n": 14,
+      "label": "Under -5%",
+      "code": "u-5"
+    },
+    {
+      "n": 15,
+      "label": "Over +5%",
+      "code": "o5"
+    },
+    {
+      "n": 16,
+      "label": "Over +10%",
+      "code": "o10"
+    },
+    {
+      "n": 17,
+      "label": "Over +15%",
+      "code": "o15"
+    },
+    {
+      "n": 18,
+      "label": "Over +20%",
+      "code": "o20"
+    },
+    {
+      "n": 19,
+      "label": "Over +25%",
+      "code": "o25"
+    },
+    {
+      "n": 20,
+      "label": "Over +30%",
+      "code": "o30"
+    },
+    {
+      "n": 21,
+      "label": "Over +35%",
+      "code": "o35"
+    },
+    {
+      "n": 22,
+      "label": "Over +40%",
+      "code": "o40"
+    },
+    {
+      "n": 23,
+      "label": "Over +45%",
+      "code": "o45"
+    },
+    {
+      "n": 24,
+      "label": "Over +50%",
+      "code": "o50"
+    }
+  ],
+  "fa_roi": [
+    {
+      "n": 1,
+      "label": "Positive (>0%)",
+      "code": "pos"
+    },
+    {
+      "n": 2,
+      "label": "Negative (<0%)",
+      "code": "neg"
+    },
+    {
+      "n": 3,
+      "label": "Very Positive (>25%)",
+      "code": "verypos"
+    },
+    {
+      "n": 4,
+      "label": "Very Negative (<-10%)",
+      "code": "veryneg"
+    },
+    {
+      "n": 5,
+      "label": "Under -50%",
+      "code": "u-50"
+    },
+    {
+      "n": 6,
+      "label": "Under -45%",
+      "code": "u-45"
+    },
+    {
+      "n": 7,
+      "label": "Under -40%",
+      "code": "u-40"
+    },
+    {
+      "n": 8,
+      "label": "Under -35%",
+      "code": "u-35"
+    },
+    {
+      "n": 9,
+      "label": "Under -30%",
+      "code": "u-30"
+    },
+    {
+      "n": 10,
+      "label": "Under -25%",
+      "code": "u-25"
+    },
+    {
+      "n": 11,
+      "label": "Under -20%",
+      "code": "u-20"
+    },
+    {
+      "n": 12,
+      "label": "Under -15%",
+      "code": "u-15"
+    },
+    {
+      "n": 13,
+      "label": "Under -10%",
+      "code": "u-10"
+    },
+    {
+      "n": 14,
+      "label": "Under -5%",
+      "code": "u-5"
+    },
+    {
+      "n": 15,
+      "label": "Over +5%",
+      "code": "o5"
+    },
+    {
+      "n": 16,
+      "label": "Over +10%",
+      "code": "o10"
+    },
+    {
+      "n": 17,
+      "label": "Over +15%",
+      "code": "o15"
+    },
+    {
+      "n": 18,
+      "label": "Over +20%",
+      "code": "o20"
+    },
+    {
+      "n": 19,
+      "label": "Over +25%",
+      "code": "o25"
+    },
+    {
+      "n": 20,
+      "label": "Over +30%",
+      "code": "o30"
+    },
+    {
+      "n": 21,
+      "label": "Over +35%",
+      "code": "o35"
+    },
+    {
+      "n": 22,
+      "label": "Over +40%",
+      "code": "o40"
+    },
+    {
+      "n": 23,
+      "label": "Over +45%",
+      "code": "o45"
+    },
+    {
+      "n": 24,
+      "label": "Over +50%",
+      "code": "o50"
+    }
+  ],
+  "fa_opermargin": [
+    {
+      "n": 1,
+      "label": "Positive (>0%)",
+      "code": "pos"
+    },
+    {
+      "n": 2,
+      "label": "Negative (<0%)",
+      "code": "neg"
+    },
+    {
+      "n": 3,
+      "label": "Very Negative (<-20%)",
+      "code": "veryneg"
+    },
+    {
+      "n": 4,
+      "label": "High (>25%)",
+      "code": "high"
+    },
+    {
+      "n": 5,
+      "label": "Under 90%",
+      "code": "u90"
+    },
+    {
+      "n": 6,
+      "label": "Under 80%",
+      "code": "u80"
+    },
+    {
+      "n": 7,
+      "label": "Under 70%",
+      "code": "u70"
+    },
+    {
+      "n": 8,
+      "label": "Under 60%",
+      "code": "u60"
+    },
+    {
+      "n": 9,
+      "label": "Under 50%",
+      "code": "u50"
+    },
+    {
+      "n": 10,
+      "label": "Under 45%",
+      "code": "u45"
+    },
+    {
+      "n": 11,
+      "label": "Under 40%",
+      "code": "u40"
+    },
+    {
+      "n": 12,
+      "label": "Under 35%",
+      "code": "u35"
+    },
+    {
+      "n": 13,
+      "label": "Under 30%",
+      "code": "u30"
+    },
+    {
+      "n": 14,
+      "label": "Under 25%",
+      "code": "u25"
+    },
+    {
+      "n": 15,
+      "label": "Under 20%",
+      "code": "u20"
+    },
+    {
+      "n": 16,
+      "label": "Under 15%",
+      "code": "u15"
+    },
+    {
+      "n": 17,
+      "label": "Under 10%",
+      "code": "u10"
+    },
+    {
+      "n": 18,
+      "label": "Under 5%",
+      "code": "u5"
+    },
+    {
+      "n": 19,
+      "label": "Under 0%",
+      "code": "u0"
+    },
+    {
+      "n": 20,
+      "label": "Under -10%",
+      "code": "u-10"
+    },
+    {
+      "n": 21,
+      "label": "Under -20%",
+      "code": "u-20"
+    },
+    {
+      "n": 22,
+      "label": "Under -30%",
+      "code": "u-30"
+    },
+    {
+      "n": 23,
+      "label": "Under -50%",
+      "code": "u-50"
+    },
+    {
+      "n": 24,
+      "label": "Under -70%",
+      "code": "u-70"
+    },
+    {
+      "n": 25,
+      "label": "Under -100%",
+      "code": "u-100"
+    },
+    {
+      "n": 26,
+      "label": "Over 0%",
+      "code": "o0"
+    },
+    {
+      "n": 27,
+      "label": "Over 5%",
+      "code": "o5"
+    },
+    {
+      "n": 28,
+      "label": "Over 10%",
+      "code": "o10"
+    },
+    {
+      "n": 29,
+      "label": "Over 15%",
+      "code": "o15"
+    },
+    {
+      "n": 30,
+      "label": "Over 20%",
+      "code": "o20"
+    },
+    {
+      "n": 31,
+      "label": "Over 25%",
+      "code": "o25"
+    },
+    {
+      "n": 32,
+      "label": "Over 30%",
+      "code": "o30"
+    },
+    {
+      "n": 33,
+      "label": "Over 35%",
+      "code": "o35"
+    },
+    {
+      "n": 34,
+      "label": "Over 40%",
+      "code": "o40"
+    },
+    {
+      "n": 35,
+      "label": "Over 45%",
+      "code": "o45"
+    },
+    {
+      "n": 36,
+      "label": "Over 50%",
+      "code": "o50"
+    },
+    {
+      "n": 37,
+      "label": "Over 60%",
+      "code": "o60"
+    },
+    {
+      "n": 38,
+      "label": "Over 70%",
+      "code": "o70"
+    },
+    {
+      "n": 39,
+      "label": "Over 80%",
+      "code": "o80"
+    },
+    {
+      "n": 40,
+      "label": "Over 90%",
+      "code": "o90"
+    }
+  ],
+  "fa_netmargin": [
+    {
+      "n": 1,
+      "label": "Positive (>0%)",
+      "code": "pos"
+    },
+    {
+      "n": 2,
+      "label": "Negative (<0%)",
+      "code": "neg"
+    },
+    {
+      "n": 3,
+      "label": "Very Negative (<-20%)",
+      "code": "veryneg"
+    },
+    {
+      "n": 4,
+      "label": "High (>20%)",
+      "code": "high"
+    },
+    {
+      "n": 5,
+      "label": "Under 90%",
+      "code": "u90"
+    },
+    {
+      "n": 6,
+      "label": "Under 80%",
+      "code": "u80"
+    },
+    {
+      "n": 7,
+      "label": "Under 70%",
+      "code": "u70"
+    },
+    {
+      "n": 8,
+      "label": "Under 60%",
+      "code": "u60"
+    },
+    {
+      "n": 9,
+      "label": "Under 50%",
+      "code": "u50"
+    },
+    {
+      "n": 10,
+      "label": "Under 45%",
+      "code": "u45"
+    },
+    {
+      "n": 11,
+      "label": "Under 40%",
+      "code": "u40"
+    },
+    {
+      "n": 12,
+      "label": "Under 35%",
+      "code": "u35"
+    },
+    {
+      "n": 13,
+      "label": "Under 30%",
+      "code": "u30"
+    },
+    {
+      "n": 14,
+      "label": "Under 25%",
+      "code": "u25"
+    },
+    {
+      "n": 15,
+      "label": "Under 20%",
+      "code": "u20"
+    },
+    {
+      "n": 16,
+      "label": "Under 15%",
+      "code": "u15"
+    },
+    {
+      "n": 17,
+      "label": "Under 10%",
+      "code": "u10"
+    },
+    {
+      "n": 18,
+      "label": "Under 5%",
+      "code": "u5"
+    },
+    {
+      "n": 19,
+      "label": "Under 0%",
+      "code": "u0"
+    },
+    {
+      "n": 20,
+      "label": "Under -10%",
+      "code": "u-10"
+    },
+    {
+      "n": 21,
+      "label": "Under -20%",
+      "code": "u-20"
+    },
+    {
+      "n": 22,
+      "label": "Under -30%",
+      "code": "u-30"
+    },
+    {
+      "n": 23,
+      "label": "Under -50%",
+      "code": "u-50"
+    },
+    {
+      "n": 24,
+      "label": "Under -70%",
+      "code": "u-70"
+    },
+    {
+      "n": 25,
+      "label": "Under -100%",
+      "code": "u-100"
+    },
+    {
+      "n": 26,
+      "label": "Over 0%",
+      "code": "o0"
+    },
+    {
+      "n": 27,
+      "label": "Over 5%",
+      "code": "o5"
+    },
+    {
+      "n": 28,
+      "label": "Over 10%",
+      "code": "o10"
+    },
+    {
+      "n": 29,
+      "label": "Over 15%",
+      "code": "o15"
+    },
+    {
+      "n": 30,
+      "label": "Over 20%",
+      "code": "o20"
+    },
+    {
+      "n": 31,
+      "label": "Over 25%",
+      "code": "o25"
+    },
+    {
+      "n": 32,
+      "label": "Over 30%",
+      "code": "o30"
+    },
+    {
+      "n": 33,
+      "label": "Over 35%",
+      "code": "o35"
+    },
+    {
+      "n": 34,
+      "label": "Over 40%",
+      "code": "o40"
+    },
+    {
+      "n": 35,
+      "label": "Over 45%",
+      "code": "o45"
+    },
+    {
+      "n": 36,
+      "label": "Over 50%",
+      "code": "o50"
+    },
+    {
+      "n": 37,
+      "label": "Over 60%",
+      "code": "o60"
+    },
+    {
+      "n": 38,
+      "label": "Over 70%",
+      "code": "o70"
+    },
+    {
+      "n": 39,
+      "label": "Over 80%",
+      "code": "o80"
+    },
+    {
+      "n": 40,
+      "label": "Over 90%",
+      "code": "o90"
+    }
+  ]
+}

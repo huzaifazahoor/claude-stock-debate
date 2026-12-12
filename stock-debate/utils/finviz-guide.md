@@ -110,7 +110,6 @@ python scripts/finviz_screen.py --describe-url "<url>"
 Check `count` and `warnings` first.
 - **0 results**: drop the strictest filter and rerun. Tell the user which one.
 - **Hit the limit**: add one filter, or sort so the best ones come first.
-- **Inferred code warning**: the code came from a pattern. If the count looks off, say so.
 - **Not in map warning**: the code went to Finviz as-is. Fine if the count looks right.
 
 Units (same trap as yfinance):
@@ -146,9 +145,13 @@ python scripts/finviz_screen.py --refresh-map
 ```
 This rebuilds sector, industry, country, theme, sub-theme, and other descriptive filters from the live page, and lists any new filters it found without codes.
 
-Fundamental and technical filters aren't in the page data. To get a new one's code by hand: pick the option on finviz.com, then copy the `f=` part from the URL. For example, choosing "EV/EBITDA under 10" adds `fa_evebitda_u10`. Add it to `finviz_map.json` under that filter's `options`.
+Fundamental and technical filters aren't in the page data. To capture their codes in bulk, run `scripts/finviz_raw/capture_codes.js` in the browser console on finviz.com (instructions are at the top of the file). The last full capture is saved in `scripts/finviz_raw/`.
 
-Known gaps: Dividend Growth, Earnings & Revenue Surprise, Latest News, and the MTD performance options have no codes yet. Elite-only filters (After-Hours, Trades, News Keywords, Held By) can't be used.
+To get a single code by hand: pick the option on finviz.com, then copy the `f=` part from the URL. For example, choosing "EV/EBITDA under 10" adds `fa_evebitda_u10`. Add it to `finviz_map.json` under that filter's `options`.
+
+Known gaps: only Earnings & Revenue Surprise is partly coded (the three "Both" options work). Performance has 119 verified options, and Finviz may list a few more after "5 Years +200%". Elite-only filters (After-Hours, Trades, News Keywords, Held By) can't be used.
+
+All other codes were checked on finviz.com on 2026-12-12, either from the page data or by picking each option and reading the URL.
 
 ## Columns
 

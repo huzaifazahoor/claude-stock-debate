@@ -155,6 +155,7 @@ stock-debate/
     grade.py            A+ to F grade, the Meyka AI grading algorithm on yfinance data
     finviz_screen.py    runs a Finviz screen from filter codes or a pasted URL
     finviz_map.json     every Finviz filter, option, signal, column, and sort order with URL codes
+    finviz_raw/         raw verified codes from finviz.com and the console script that captures them
     requirements.txt
 ```
 
